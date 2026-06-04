@@ -1,0 +1,269 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=yes" />
+  <title>1-Year Research Course — Full Slide Library</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet">
+  <style>
+    :root {
+      --bg: #ffffff;
+      --text: #111827;
+      --muted: #4b5563;
+      --line: #e5e7eb;
+      --accent: #1a56db;
+      --accent-dark: #1e3a8a;
+      --chip-1: #dbeafe; --ink-1: #1e3a8a;
+      --chip-2: #fef3c7; --ink-2: #92400e;
+      --chip-3: #d1fae5; --ink-3: #065f46;
+      --chip-4: #ede9fe; --ink-4: #4c1d95;
+      --chip-5: #fee2e2; --ink-5: #991b1b;
+      --chip-6: #ffedd5; --ink-6: #9a3412;
+    }
+    * { box-sizing: border-box; }
+    html, body { height: 100%; }
+    body {
+      margin: 0;
+      font-family: "Inter", system-ui, -apple-system, Segoe UI, Roboto, sans-serif;
+      background:
+        radial-gradient(900px 500px at 10% -10%, #eef2ff 0%, transparent 60%),
+        radial-gradient(700px 400px at 110% 20%, #fff7ed 0%, transparent 55%),
+        var(--bg);
+      color: var(--text);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+    header {
+      position: sticky;
+      top: 0;
+      z-index: 50;
+      backdrop-filter: blur(14px);
+      background: rgba(255, 255, 255, 0.72);
+      border-bottom: 1px solid var(--line);
+    }
+    .header-inner {
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 18px 24px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+    }
+    .brand {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    .brand-mark {
+      width: 34px; height: 34px;
+      border-radius: 10px;
+      background: linear-gradient(135deg, #2563eb, #7c3aed);
+      display: grid; place-items: center;
+      color: white; font-weight: 700;
+      box-shadow: 0 10px 20px rgba(79, 70, 229, 0.18);
+    }
+    .brand-text {
+      font-weight: 700;
+      font-size: 16px;
+      letter-spacing: -0.01em;
+    }
+    .badge-row { display: flex; gap: 8px; align-items: center; }
+    .badge {
+      display: inline-flex;
+      padding: 6px 10px;
+      border-radius: 999px;
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.02em;
+    }
+    .badge-blue { background: var(--chip-1); color: var(--ink-1); }
+    .badge-yellow { background: var(--chip-2); color: var(--ink-2); }
+    main {
+      flex: 1 1 auto;
+      width: 100%;
+      max-width: 1100px;
+      margin: 0 auto;
+      padding: 28px 24px 60px;
+    }
+    .hero {
+      margin: 6px 0 18px;
+    }
+    .hero h1 {
+      font-size: clamp(28px, 3.2vw, 40px);
+      font-weight: 700;
+      letter-spacing: -0.03em;
+      line-height: 1.1;
+      margin: 0 0 10px;
+    }
+    .hero p {
+      margin: 0;
+      color: var(--muted);
+      font-size: 17px;
+      line-height: 1.55;
+      max-width: 70ch;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 16px;
+    }
+    @media (max-width: 840px) { .grid { grid-template-columns: 1fr; } }
+    .card {
+      position: relative;
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 20px;
+      background: rgba(255, 255, 255, 0.6);
+      box-shadow: 0 10px 30px rgba(16, 24, 40, 0.06);
+      transition: transform .18s ease, box-shadow .18s ease, border-color .18s ease;
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+    }
+    .card:hover {
+      transform: translateY(-3px);
+      border-color: #cbd5e1;
+      box-shadow: 0 18px 40px rgba(16, 24, 40, 0.1);
+    }
+    .card-head {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 10px;
+    }
+    .card-title {
+      font-weight: 700;
+      font-size: 18px;
+      letter-spacing: -0.01em;
+    }
+    .card-meta {
+      color: var(--muted);
+      font-size: 13px;
+    }
+    .pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 10px 14px;
+      border-radius: 12px;
+      font-weight: 600;
+      font-size: 14px;
+      text-decoration: none;
+      transition: filter .15s ease;
+    }
+    .pill:hover { filter: brightness(0.96); }
+    .pill-1 { background: var(--chip-1); color: var(--ink-1); }
+    .pill-2 { background: var(--chip-2); color: var(--ink-2); }
+    .pill-3 { background: var(--chip-3); color: var(--ink-3); }
+    .pill-4 { background: var(--chip-4); color: var(--ink-4); }
+    .pill-5 { background: var(--chip-5); color: var(--ink-5); }
+    .pill-6 { background: var(--chip-6); color: var(--ink-6); }
+    .arrow {
+      margin-left: auto;
+      opacity: 0.7;
+    }
+    footer {
+      border-top: 1px solid var(--line);
+      padding: 18px 24px;
+      color: var(--muted);
+      font-size: 13px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 12px;
+      flex-wrap: wrap;
+    }
+    a { color: inherit; }
+    .skip { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0,0,0,0); white-space: nowrap; border: 0; }
+    .skip:focus { position: fixed; top: 10px; left: 10px; width: auto; height: auto; padding: 8px 12px; margin: 0; background: #000; color: #fff; z-index: 100; }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header>
+    <div class="header-inner">
+      <div class="brand">
+        <div class="brand-mark" aria-hidden="true">R</div>
+        <div class="brand-text">Research Course Slides</div>
+      </div>
+      <div class="badge-row">
+        <span class="badge badge-blue">12 Months</span>
+        <span class="badge badge-yellow">48 Weeks</span>
+        <span class="badge badge-green">Beginner Friendly</span>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <h1>1-Year Research Teaching Slides</h1>
+      <p>Choose a month-pair below to open its lesson deck. Each deck was researched and polished end-to-end, then exported as a standalone presentation.</p>
+    </section>
+
+    <div class="grid" role="list">
+      <a class="card" role="listitem" href="months-1-2-slides/index.html">
+        <div class="card-head">
+          <div class="card-title">Months 1–2</div>
+          <div class="card-meta">Weeks 1–8</div>
+        </div>
+        <div>What Is Research? / Finding Good Sources</div>
+        <div class="pill pill-1">Open deck <span class="arrow" aria-hidden="true">→</span></div>
+      </a>
+
+      <a class="card" role="listitem" href="months-3-4-slides/index.html">
+        <div class="card-head">
+          <div class="card-title">Months 3–4</div>
+          <div class="card-meta">Weeks 9–16</div>
+        </div>
+        <div>Reading Research / Qualitative Methods</div>
+        <div class="pill pill-2">Open deck <span class="arrow" aria-hidden="true">→</span></div>
+      </a>
+
+      <a class="card" role="listitem" href="months-5-6-slides/index.html">
+        <div class="card-head">
+          <div class="card-title">Months 5–6</div>
+          <div class="card-meta">Weeks 17–24</div>
+        </div>
+        <div>Quantitative Methods / Data Organization</div>
+        <div class="pill pill-3">Open deck <span class="arrow" aria-hidden="true">→</span></div>
+      </a>
+
+      <a class="card" role="listitem" href="months-7-8-slides/index.html">
+        <div class="card-head">
+          <div class="card-title">Months 7–8</div>
+          <div class="card-meta">Weeks 25–32</div>
+        </div>
+        <div>Algorithms as Research / Web Documentation</div>
+        <div class="pill pill-4">Open deck <span class="arrow" aria-hidden="true">→</span></div>
+      </a>
+
+      <a class="card" role="listitem" href="months-9-10-slides/index.html">
+        <div class="card-head">
+          <div class="card-title">Months 9–10</div>
+          <div class="card-meta">Weeks 33–40</div>
+        </div>
+        <div>AI in Research / Case Studies</div>
+        <div class="pill pill-5">Open deck <span class="arrow" aria-hidden="true">→</span></div>
+      </a>
+
+      <a class="card" role="listitem" href="months-11-12-slides/index.html">
+        <div class="card-head">
+          <div class="card-title">Months 11–12</div>
+          <div class="card-meta">Weeks 41–48</div>
+        </div>
+        <div>Research Project / Presentation & Ethics</div>
+        <div class="pill pill-6">Open deck <span class="arrow" aria-hidden="true">→</span></div>
+      </a>
+    </div>
+  </main>
+
+  <footer>
+    <div>1-Year Research Course · Full 12-month curriculum</div>
+    <div>Local preview · then Vercel deployment</div>
+  </footer>
+</body>
+</html>

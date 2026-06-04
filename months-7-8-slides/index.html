@@ -1,0 +1,665 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Months 7–8: Research Sequencing & Web Documentation</title>
+
+  <!-- Reveal.js from CDN -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reset.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/theme/white.css" id="theme" />
+
+  <!-- Syntax highlighting theme -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/highlight/monokai.css" />
+
+  <style>
+    /* ── Custom overrides ── */
+    .reveal {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+    }
+    .reveal h1, .reveal h2, .reveal h3 {
+      font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+    .reveal h1 { font-size: 2.2em; }
+    .reveal h2 { font-size: 1.6em; color: #2563eb; }
+    .reveal h3 { font-size: 1.15em; color: #1d4ed8; }
+
+    /* ── Section badge colours ── */
+    .badge-purple  { display:inline-block; background:#7c3aed; color:#fff; padding:2px 12px; border-radius:20px; font-size:.85em; margin-bottom:12px; }
+    .badge-blue    { display:inline-block; background:#2563eb; color:#fff; padding:2px 12px; border-radius:20px; font-size:.85em; margin-bottom:12px; }
+    .badge-teal    { display:inline-block; background:#0d9488; color:#fff; padding:2px 12px; border-radius:20px; font-size:.85em; margin-bottom:12px; }
+
+    /* ── Two-column layout ── */
+    .col { display:inline-block; vertical-align:top; width:48%; }
+    .col + .col { margin-left:3%; }
+
+    /* ── Tables ── */
+    .reveal table { width:100%; border-collapse:collapse; font-size:.72em; }
+    .reveal th { background:#eff6ff; border:1px solid #bfdbfe; padding:6px 10px; text-align:left; }
+    .reveal td { border:1px solid #d1d5db; padding:5px 10px; }
+
+    /* ── Code blocks ── */
+    .reveal pre { width:100%; font-size:.65em; }
+    .reveal code { font-family: 'Cascadia Code', 'Fira Code', 'Courier New', monospace; }
+
+    /* ── Week label pill ── */
+    .week-pill { display:inline-block; background:#f3f4f6; border:1px solid #d1d5db; border-radius:16px; padding:2px 14px; font-size:.8em; margin-bottom:8px; }
+
+    /* ── Card grid ── */
+    .card-row { display:flex; gap:18px; margin-top:20px; }
+    .card     { flex:1; background:#f8fafc; border:1px solid #e2e8f0; border-radius:10px; padding:16px; text-align:left; font-size:.72em; }
+    .card h4  { margin:0 0 6px; font-size:1em; color:#1e40af; }
+
+    /* ── Flowchart ── */
+    .flow { text-align:center; font-size:.72em; }
+    .flow-box { display:inline-block; border:2px solid #374151; border-radius:6px; padding:10px 22px; margin:6px; }
+    .flow-box.oval   { border-radius:30px; background:#dbeafe; }
+    .flow-box.diamond{ transform:rotate(0deg); border-radius:4px; background:#fef3c7; padding:10px 30px; }
+    .flow-box.para   { background:#d1fae5; transform:skewX(-10deg); }
+    .flow-arrow { font-size:1.4em; color:#6b7280; }
+  </style>
+</head>
+
+<body>
+  <div class="reveal">
+
+    <!-- ══════════════════════════════════════════════
+         TITLE SLIDE
+    ══════════════════════════════════════════════ -->
+    <section>
+      <h1 style="font-size:2.6em; color:#1e3a8a;">
+        🟣🔵 Research Sequencing &amp; Web Documentation
+      </h1>
+      <p style="font-size:1.1em; color:#4b5563;">
+        Months 7–8 · Research Skills Program · Weeks 25–32
+      </p>
+      <p style="font-size:.9em; color:#6b7280;">
+        From algorithms to live webpages — bridging research and the web
+      </p>
+      <hr style="border-color:#e5e7eb; margin:24px 0;" />
+      <p style="font-size:.8em; color:#6b7280;">
+        Audience: Beginner researchers &nbsp;·&nbsp; No coding experience required
+      </p>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+         OVERVIEW
+    ══════════════════════════════════════════════ -->
+    <section>
+      <h2>🎯 What You'll Learn</h2>
+      <div class="card-row">
+        <div class="card">
+          <h4>🟣 Month 7 — Algorithms</h4>
+          <ul>
+            <li>What an algorithm is (it's just a recipe!)</li>
+            <li>Reading &amp; creating flowcharts</li>
+            <li>Writing clear pseudocode</li>
+            <li>Debugging broken procedures</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>🔵 Month 8 — Web Pages</h4>
+          <ul>
+            <li>HTML basics in plain English</li>
+            <li>Building a real research webpage</li>
+            <li>Linking pages &amp; navigation</li>
+            <li>Publishing to the web</li>
+          </ul>
+        </div>
+      </div>
+      <p style="margin-top:24px; font-size:.8em; color:#374151;">
+        <strong>Core insight:</strong> Research structure and web structure are the same skill —<br />
+        organizing information clearly so others (and you) can follow it.
+      </p>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+         COURSE MAP
+    ══════════════════════════════════════════════ -->
+    <section>
+      <h2>🗺️ Course Map: Weeks at a Glance</h2>
+      <table>
+        <thead>
+          <tr><th>Week</th><th>Focus</th><th>Key Activity</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>25</td><td>What Is an Algorithm?</td><td>Algorithm deconstruction lab</td></tr>
+          <tr><td>26</td><td>Flowcharts &amp; Pseudocode</td><td>Research process flowchart &amp; pseudocode report</td></tr>
+          <tr style="background:#ede9fe;"><td>27</td><td>HTML Basics &amp; Research Pages</td><td>Build-a-page lab</td></tr>
+          <tr style="background:#ede9fe;"><td>28</td><td>Navigation &amp; Publishing</td><td>Publish your topic page</td></tr>
+          <tr><td>29</td><td>Month 7 Mid-Point Review</td><td>Debug a broken procedure</td></tr>
+          <tr style="background:#ede9fe;"><td>30</td><td>Research Page Drafting</td><td>Draft and peer review</td></tr>
+          <tr style="background:#ede9fe;"><td>31</td><td>Connecting Pages &amp; Navigation</td><td>Navigation-building studio</td></tr>
+          <tr style="background:#ede9fe;"><td>32</td><td>Month 8 Wrap-Up</td><td>Published webpage + reflection due</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+         MONTH 7 TITLE
+    ══════════════════════════════════════════════ -->
+    <section>
+      <span class="badge-purple">MONTH 7</span>
+      <h1 style="color:#7c3aed;">Algorithms as Research Steps</h1>
+      <p style="font-size:1em; color:#4b5563;">Weeks 25–29 · From messy real-world problems to logical sequences</p>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+         WEEK 25
+    ══════════════════════════════════════════════ -->
+    <section>
+      <div class="week-pill">Week 25</div>
+      <h2>🧠 What Is an Algorithm?</h2>
+      <p style="font-size:.85em; color:#374151; margin-top:10px;">
+        An <strong>algorithm</strong> is a <em>step-by-step set of instructions</em> for solving a problem.
+      </p>
+
+      <div class="card-row">
+        <div class="card">
+          <h4>Key Insight</h4>
+          <p>"If you can make toast, you already understand algorithms."</p>
+          <p style="margin-top:8px;">What happens if you pour water <em>before</em> putting the cup in place?<br />
+          What happens if you analyze data <em>before</em> collecting it?</p>
+        </div>
+        <div class="card">
+          <h4>Real Research Example</h4>
+          <p style="margin-top:0;">collect survey → clean data → make charts → write findings</p>
+          <p style="margin-top:8px;">Every research process is itself an algorithm!</p>
+        </div>
+      </div>
+
+      <div style="text-align:left; font-size:.72em; background:#f9fafb; border:1px solid #e5e7eb; border-radius:8px; padding:14px; margin-top:16px;">
+        <strong>📝 Guided Exercise — Write the "Research Survey" Algorithm</strong>
+        <p style="margin:6px 0;">Write a clear, numbered algorithm for the survey you designed in Month 5.</p>
+        <p style="margin:4px 0;">Template: INPUTS → STEP-BY-STEP PROCESS (8 steps) → OUTPUT → WHAT COULD GO WRONG?</p>
+        <pre style="font-size:.7em;"><code>1. Print 20 copies of the survey.
+2. Approach first classmate during break time.
+3. Explain the survey and ask if they want to participate.
+4. If yes → hand them the survey and clipboard.
+5. Wait for them to finish, then collect the response.
+6. Say thank you and move to next person.
+7. Repeat Steps 2–6 until 20 responses are collected.
+8. Check that all surveys are filled out before leaving.</code></pre>
+      </div>
+    </section>
+
+    <!-- KEY TERMS TABLE -->
+    <section>
+      <h2>📖 Key Terms — Month 7 (Part 1)</h2>
+      <table>
+        <thead>
+          <tr><th>Term</th><th>Plain-English Definition</th><th>Example</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Algorithm</strong></td><td>Step-by-step instructions for solving a problem</td><td>A recipe; survey steps</td></tr>
+          <tr><td><strong>Sequence</strong></td><td>The order in which steps happen</td><td>Collect → clean → analyze (wrong order breaks it)</td></tr>
+          <tr><td><strong>Input</strong></td><td>Information you start with</td><td>Survey responses, raw data</td></tr>
+          <tr><td><strong>Output</strong></td><td>Result or product at the end</td><td>Cleaned dataset, bar chart, summary</td></tr>
+          <tr><td><strong>Decision point</strong></td><td>Place where the process branches</td><td>"If response is blank → ask again"</td></tr>
+          <tr><td><strong>Condition</strong></td><td>A yes/no or true/false test</td><td>"Is the response blank?"</td></tr>
+          <tr><td><strong>Loop / repeat</strong></td><td>Doing the same step more than once</td><td>Asking 20 people the same question</td></tr>
+          <tr><td><strong>Pseudocode</strong></td><td>"Fake code" — plain-English instructions that look like code</td><td>"FOR each student: ask, write"</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:.7em; color:#6b7280; margin-top:10px;">💡 <em>Order matters!</em> Get dressed: socks → shoes, not shoes → socks.</p>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+         WEEK 26 – FLOWCHARTS
+    ══════════════════════════════════════════════ -->
+    <section>
+      <div class="week-pill">Week 26</div>
+      <h2>🔀 Flowcharts — Visualizing Logic</h2>
+      <p style="font-size:.85em;">Flowcharts use a <strong>universal visual language</strong>. Five shapes let you draw any process.</p>
+
+      <div class="flow" style="margin-top:16px;">
+        <div class="flow-box oval">START / END</div>
+        <div class="flow-arrow">▼</div>
+        <div class="flow-box">Do Something<br /><em>(rectangle)</em></div>
+        <div class="flow-arrow">▼</div>
+        <div class="flow-box diamond">Is response blank?<br /><em>Yes / No</em></div>
+        <div class="flow-arrow">▼</div>
+        <div class="flow-box para">Read answer<br /><em>(input/output)</em></div>
+        <div class="flow-arrow">▼</div>
+        <div class="flow-box oval">END</div>
+      </div>
+
+      <div style="font-size:.7em; margin-top:12px; text-align:left;">
+        <strong>Mini Activity:</strong> In pairs, create a flowchart for a research process (keep/remove a response, conduct a 5-question interview, or create a chart).
+        Requirements: ≥5 shapes · 1 decision diamond · arrows connecting every step.
+      </div>
+    </section>
+
+    <!-- PSEUDOCODE SLIDE -->
+    <section>
+      <div class="week-pill">Week 26 (continued)</div>
+      <h2>💬 Writing Pseudocode</h2>
+      <p style="font-size:.85em;">Pseudocode is "fake code" — clear English instructions that follow a simple structure.</p>
+
+      <pre style="font-size:.68em;"><code class="language-python">PSEUDOCODE: Conduct 20 Classmate Surveys
+====================================
+START
+
+SET survey_topic  = "Favorite Study Snack"
+SET num_needed    = 20
+SET num_collected = 0
+
+REPEAT UNTIL num_collected = 20:
+    APPROACH next classmate
+    SAY: "Can I ask you 3 quick questions?"
+
+    IF they say YES:
+        ASK Q1, record answer
+        ASK Q2, record answer
+        ASK Q3, record answer
+        ADD 1 to num_collected
+    ELSE:
+        SAY: "No problem, thanks anyway!"
+        CONTINUE
+    END IF
+END REPEAT
+
+OUTPUT: Total responses, raw data sheet
+END</code></pre>
+
+      <p style="font-size:.72em; margin-top:12px; color:#374151;">
+        <strong>Rules:</strong> Use `IF / THEN / ELSE / FOR EACH / REPEAT / END` · Indent inside loops · Be specific — "ask the question" beats "do the interview"
+      </p>
+    </section>
+
+    <!-- DEBUG SLIDE -->
+    <section>
+      <div class="week-pill">Week 26 &amp; Week 29</div>
+      <h2>🐛 Debug a Broken Procedure</h2>
+      <p style="font-size:.85em; color:#374151;">Spot what's wrong — it's a skill, not a failure!</p>
+
+      <div style="background:#fef2f2; border:1px solid #fecaca; border-radius:10px; padding:16px; text-align:left; font-size:.75em;">
+        <strong style="color:#b91c1c;">❌ Broken Algorithm:</strong>
+        <pre style="margin:8px 0; background:#fff; border:1px solid #fecaca; border-radius:6px; padding:10px;"><code>1. Write your research question.
+2. Collect survey data.
+3. Remove any responses you don't like.  ← BIAS!
+4. Enter all data in a spreadsheet.
+5. Make a bar chart.                    ← MISSING stats!
+6. Write your findings.</code></pre>
+        <strong style="color:#15803d;">✅ Fixed Version:</strong>
+        <pre style="margin:8px 0; background:#f0fdf4; border:1px solid #bbf7d0; border-radius:6px; padding:10px;"><code>1. Write your research question.
+2. Design your survey.
+3. Pilot-test with 2–3 classmates and revise.
+4. Collect at least 15 responses.
+5. Enter all responses in a spreadsheet.
+6. Clean the data (fix typos, check duplicates).
+7. Calculate at least one percentage and one average.
+8. Create a labeled chart.
+9. Write findings with numbers and a conclusion.</code></pre>
+      </div>
+    </section>
+
+    <!-- MONTH 7 ASSESSMENT -->
+    <section>
+      <h2>📊 Month 7 Assessment Snapshot</h2>
+      <table>
+        <thead>
+          <tr><th>Tool / Assignment</th><th>Purpose</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Algorithm deconstruction lab</td><td>Check understanding of sequencing</td></tr>
+          <tr><td>Flowchart creation</td><td>Assess ability to visualize logic</td></tr>
+          <tr><td>Pseudocode Report</td><td>Clear steps · conditions/loops · matching flowchart · 2-para reflection</td></tr>
+          <tr><td>Debug exercise</td><td>Apply error-spotting skills</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:.8em; margin-top:16px; color:#374151;">
+        <strong>Pseudocode Report grading:</strong>&nbsp;
+        Step clarity 30% · Use of conditionals/loops 25% · Flowchart match 25% · Reflection 20%
+      </p>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+         MONTH 8 TITLE
+    ══════════════════════════════════════════════ -->
+    <section>
+      <span class="badge-blue">MONTH 8</span>
+      <h1 style="color:#2563eb;">Web Research Documentation</h1>
+      <p style="font-size:1em; color:#4b5563;">Weeks 27–32 · From research steps to a published webpage</p>
+    </section>
+
+    <!-- WEEK 27 – HTML BASICS -->
+    <section>
+      <div class="week-pill">Week 27</div>
+      <h2>🌐 HTML Basics — What Is a Webpage?</h2>
+      <p style="font-size:.85em;">
+        A <strong>webpage is just a text file with labels</strong>. If you've written an essay with headings, you already understand 80% of HTML.
+      </p>
+
+      <div class="card-row">
+        <div class="card">
+          <h4>The Five Essential Tags</h4>
+          <pre style="font-size:.65em;"><code>&lt;html&gt;...&lt;/html&gt;   wraps the whole page
+&lt;head&gt;...&lt;/head&gt;   title, meta info
+&lt;body&gt;...&lt;/body&gt;   everything visible
+&lt;h1&gt;...&lt;/h1&gt;       main heading
+&lt;p&gt;...&lt;/p&gt;         paragraph
+&lt;a href="..."&gt;...&lt;/a&gt;  a link
+&lt;img src="..." alt="..."&gt;  an image</code></pre>
+        </div>
+        <div class="card">
+          <h4>Complete Skeleton</h4>
+          <pre style="font-size:.62em;"><code>&lt;!DOCTYPE html&gt;
+&lt;html&gt;
+&lt;head&gt;
+  &lt;meta charset="UTF-8"&gt;
+  &lt;title&gt;My Research&lt;/title&gt;
+&lt;/head&gt;
+&lt;body&gt;
+  &lt;h1&gt;My Research Topic&lt;/h1&gt;
+  &lt;p&gt;I surveyed 20 students...&lt;/p&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+        </div>
+      </div>
+      <p style="font-size:.75em; margin-top:14px; color:#374151;">
+        🎯 <strong>Goal:</strong> Create a <code>research.html</code> page with ≥3 headings, 2 paragraphs, and 1 image. Open it in a browser — it just works!
+      </p>
+    </section>
+
+    <!-- WEEK 27 – TAG DETECTIVE -->
+    <section>
+      <div class="week-pill">Week 27</div>
+      <h2>🔍 Activity: Tag Detective</h2>
+      <p style="font-size:.85em;">Find the errors hiding in this "broken" HTML snippet:</p>
+
+      <div style="background:#fffbeb; border:1px solid #fcd34d; border-radius:10px; padding:18px; text-align:left; font-size:.7em;">
+        <pre style="background:#fffbe6; border:none;"><code>&lt;html&gt;
+&lt;head&gt;
+&lt;&lt;title&gt;My Research Pagetitle&gt;
+&lt;/head&gt;
+&lt;body&gt;
+&lt;h1Survey Results&lt;/h1&gt;
+&lt;p&gt;I asked 20 students about their favorite snacks.&lt;/p&gt;
+&lt;p&gt;The results are shown below:&lt;/p&gt;
+&lt;img src="chart.jpg" alt="chart"&gt;
+&lt;a href="results.html"&gt;See Results&lt;/a&gt;
+&lt;/body&gt;
+&lt;/html&gt;</code></pre>
+      </div>
+
+      <p style="font-size:.75em; margin-top:10px;">
+        <strong>Errors to find (8 total):</strong>&nbsp;
+        `<<title>` · `Pagetitle>` . `&lt;h1` no `&gt;` · missing `&lt;/p&gt;` · missing `alt` attribute value · misspelled `&lt;/title&gt;` …
+      </p>
+      <p style="font-size:.7em; color:#6b7280;">
+        Teacher tip: Normalize broken code! "Great — now we get to debug!"
+      </p>
+    </section>
+
+    <!-- WEEK 28 – NAVIGATION -->
+    <section>
+      <div class="week-pill">Week 28</div>
+      <h2>🧭 Navigation &amp; Multi-Page Sites</h2>
+      <p style="font-size:.85em;">A webpage without navigation is like a building with no doors.</p>
+
+      <table style="font-size:.72em;">
+        <thead>
+          <tr><th>Goal</th><th>HTML Code</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Link to another page (same folder)</td><td><code>&lt;a href="page2.html"&gt;Go to Page 2&lt;/a&gt;</code></td></tr>
+          <tr><td>Jump to a section on the same page</td><td><code>&lt;a href="#results"&gt;Jump to Results&lt;/a&gt;</code></td></tr>
+          <tr><td>Label a section so it can be linked to</td><td><code>&lt;h2 id="results"&gt;Results&lt;/h2&gt;</code></td></tr>
+          <tr><td>Link to an external website</td><td><code>&lt;a href="https://..."&gt;Site&lt;/a&gt;</code></td></tr>
+          <tr><td>Open link in new tab</td><td>Add <code>target="_blank"</code></td></tr>
+        </tbody>
+      </table>
+
+      <div style="text-align:left; font-size:.72em; background:#eff6ff; border-radius:8px; padding:12px; margin-top:14px;">
+        <strong>Build-a-Page Lab:</strong> Starting from <code>research.html</code> (Week 27), add two nav links (Home + "See My Data"), then create <code>data.html</code> with a data table. Every page links back home!
+      </div>
+    </section>
+
+    <!-- WEEK 28 – PUBLISHING -->
+    <section>
+      <div class="week-pill">Week 28</div>
+      <h2>🚀 Publishing — Going Live!</h2>
+      <p style="font-size:.85em;">Sharing your `.html` file means you've built something real.</p>
+
+      <div class="card-row">
+        <div class="card">
+          <h4>📤 Free Hosting Options</h4>
+          <ul>
+            <li><strong>Neocities</strong> — simple, beginner-friendly</li>
+            <li><strong>Netlify Drop</strong> — drag &amp; drop, no account needed</li>
+            <li><strong>GitHub Pages</strong> — if the class uses Git</li>
+            <li><strong>Google Drive / Email</strong> — share the HTML file directly</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>✅ Publishing Checklist</h4>
+          <ul>
+            <li>All tags properly closed</li>
+            <li>At least 3 pages linked together</li>
+            <li>Real content, no placeholders</li>
+            <li>Image displayed correctly</li>
+            <li>Navigation bar on every page</li>
+            <li>"← Back to Home" link on each non-home page</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ══════════════════════════════════════════════
+         WEEKS 29–32
+    ══════════════════════════════════════════════ -->
+    <section>
+      <h2>🗓️ Weeks 29–32 at a Glance</h2>
+      <table>
+        <thead>
+          <tr><th>Week</th><th>Theme</th><th>Key Activity</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>29</td><td>Mid-Point Review</td><td>Debug a flawed research algorithm · peer pseudocode check</td></tr>
+          <tr><td>30</td><td>Drafting &amp; Peer Review</td><td>Revise <code>research.html</code> · add a References section (<code>&lt;ul&gt;&lt;li&gt;</code>)</td></tr>
+          <tr><td>31</td><td>Connecting Pages</td><td>Site map sketch · navigation bar on every page · ≥3 connected pages</td></tr>
+          <tr style="background:#eff6ff;"><td>32</td><td>🏁 Wrap-Up &amp; Publish</td><td>Final website due · 2-min site tour · 3-part reflection</td></tr>
+        </tbody>
+      </table>
+      <p style="font-size:.75em; margin-top:14px;">
+        <strong>Final Website Requirements:</strong> Home page + Data page + Reflection/References page · shared nav bar · ≥2 paragraphs per page · valid HTML · working links
+      </p>
+    </section>
+
+    <!-- FINAL ASSIGNMENT -->
+    <section>
+      <h2>📦 Month 8 Final Assignment</h2>
+      <div style="text-align:left; font-size:.75em;">
+        <div class="card-row">
+          <div class="card">
+            <h4>Part A — Research Website (3+ pages)</h4>
+            <ul>
+              <li><code>index.html</code> — topic, question, findings summary</li>
+              <li><code>data.html</code> — raw data table or labeled chart</li>
+              <li><code>reflection.html</code> or <code>references.html</code></li>
+            </ul>
+          </div>
+          <div class="card">
+            <h4>Part B — HTML Structure Check</h4>
+            <ul>
+              <li>Screenshot of each HTML file</li>
+              <li>3 sentences explaining <code>&lt;head&gt;</code> vs <code>&lt;body&gt;</code></li>
+            </ul>
+            <h4 style="margin-top:14px;">Part C — 1-Minute Reflection</h4>
+            <ul>
+              <li>HTML = research paper outline?</li>
+              <li>Most useful tag and why?</li>
+              <li>What would you add with more time?</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ASSESSMENT GUIDANCE -->
+    <section>
+      <h2>📊 End-of-Module Assessment</h2>
+      <table>
+        <thead>
+          <tr><th>Assignment</th><th>Weight</th><th>What To Look For</th></tr>
+        </thead>
+        <tbody>
+          <tr><td>Pseudocode Report</td><td>30%</td><td>Clear steps · conditionals/loops · matching flowchart · reflection</td></tr>
+          <tr><td>Research Website Draft</td><td>25%</td><td>Valid HTML · ≥3 pages · working navigation · real content · image</td></tr>
+          <tr><td>Data Page &amp; Chart</td><td>20%</td><td>Real Months 5–6 data · labeled chart or table</td></tr>
+          <tr><td>Peer Review Participation</td><td>10%</td><td>Quality of feedback · ability to spot strengths &amp; issues</td></tr>
+          <tr><td>Final Reflection</td><td>15%</td><td>Connection between algorithms, research &amp; web structure</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <!-- TEACHING TIPS SUMMARY -->
+    <section>
+      <h2>💡 Teaching Tips — Months 7–8 Summary</h2>
+      <div style="font-size:.78em; text-align:left; columns:2; column-gap:24px;">
+        <ol>
+          <li><strong>Normalize confusion.</strong> "This feels weird now, but in two weeks it will feel normal."</li>
+          <li><strong>Use analogies.</strong> HTML = essay structure · Algorithm = recipe · Flowchart = map</li>
+          <li><strong>Visuals first, code second.</strong> Draw the flowchart <em>before</em> opening the text editor.</li>
+          <li><strong>Celebrate broken code.</strong> "Great — now we get to debug!"</li>
+          <li><strong>Connect Month 7 → Month 5.</strong> "You already ran this survey. Now you describe <em>how</em> you ran it."</li>
+          <li><strong>Connect Month 8 → Month 6.</strong> "This is the clean dataset you built. Now display it to the world."</li>
+          <li><strong>Let tools do what they're best at.</strong> Spreadsheets calculate · Browsers display · Algorithms organize.</li>
+          <li><strong>Publish with pride.</strong> A live URL or shared file fuels motivation for the final project.</li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- CRASH SHEET -->
+    <section>
+      <h2>📦 Quick-Reference Crash Sheet</h2>
+      <div style="font-size:.72em; text-align:left; columns:2; column-gap:24px;">
+        <div>
+          <strong>Algorithms</strong>
+          <ul>
+            <li>Algorithm = step-by-step recipe</li>
+            <li>Sequence = order of steps</li>
+            <li>Input = what you start with</li>
+            <li>Output = what you end with</li>
+            <li>Pseudocode = plain-English "fake code"</li>
+            <li>Debug = find and fix errors</li>
+          </ul>
+          <strong>Flowchart Shapes</strong>
+          <ul>
+            <li>⬭ Oval = Start / End</li>
+            <li>▭ Rectangle = Do something</li>
+            <li>◇ Diamond = Decision (yes / no)</li>
+            <li>▱ Parallelogram = Input / Output</li>
+            <li>→ Arrow = Direction</li>
+          </ul>
+        </div>
+        <div>
+          <strong>HTML Essentials</strong>
+          <ul>
+            <li><code>&lt;!DOCTYPE html&gt;</code> starts every file</li>
+            <li><code>&lt;html&gt;</code> wraps the whole page</li>
+            <li><code>&lt;head&gt;</code> holds title &amp; meta</li>
+            <li><code>&lt;body&gt;</code> holds visible content</li>
+            <li><code>&lt;h1&gt;</code> biggest · <code>&lt;h2&gt;</code> sub-heading</li>
+            <li><code>&lt;p&gt;</code> paragraph</li>
+            <li><code>&lt;a href=""&gt;</code> link</li>
+            <li><code>&lt;img src="" alt=""&gt;</code> image</li>
+          </ul>
+          <strong>Common Mistakes</strong>
+          <ol>
+            <li>Missing <code>&gt;</code> on opening tag</li>
+            <li>Missing closing tag</li>
+            <li>Saved as <code>.txt</code> not <code>.html</code></li>
+            <li>Image not in same folder</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- REFLECTION QUESTIONS -->
+    <section>
+      <h2>🔄 End-of-Module Reflection</h2>
+      <p style="font-size:.85em; color:#374151;">Answer honestly — this is for you, not for a grade.</p>
+      <ul style="font-size:.80em; text-align:left;">
+        <li>When you first saw an HTML file, what did you expect vs. what was it really like?</li>
+        <li>Think of a time you explained a research process — how was that like writing pseudocode?</li>
+        <li>What is one algorithm you use every day that you could write out as steps?</li>
+        <li>Which flowchart shape did you use the most? Why?</li>
+        <li>What is one thing you wish you'd known about HTML before starting?</li>
+        <li>How is organizing a website like organizing a research paper?</li>
+        <li>Who helped you the most — a peer, a video, or the teacher?</li>
+        <li>What skill from Months 7–8 will you use again in the future?</li>
+      </ul>
+    </section>
+
+    <!-- RESOURCES -->
+    <section>
+      <h2>📚 Suggested Resources for Teachers</h2>
+      <div style="font-size:.73em; text-align:left; columns:2; column-gap:24px;">
+        <ul>
+          <li><strong>W3Schools HTML Tutorial</strong> — w3schools.com/html</li>
+          <li><strong>MDN Web Docs</strong> — developer.mozilla.org</li>
+          <li><strong>Code.org Algorithm Practices</strong> — puzzle games, no programming</li>
+          <li><strong>Draw.io / diagrams.net</strong> — free flowchart tool</li>
+          <li><strong>Lucidchart</strong> — flowchart templates for beginners</li>
+          <li><strong>BBC Bitesize — Algorithm Basics</strong> — excellent beginner explanations</li>
+          <li><strong>Scratch</strong> — visual programming before HTML</li>
+        </ul>
+        <ul>
+          <li><strong>Neocities</strong> — neocities.org (free hosting)</li>
+          <li><strong>Netlify Drop</strong> — drag-and-drop publishing</li>
+          <li><strong>GitHub Pages</strong> — free hosting with Git</li>
+          <li><strong>W3C HTML Validator</strong> — validator.w3.org</li>
+          <li>YouTube: "beginner HTML tutorials"</li>
+          <li><strong>Google Sites</strong> — plan B / comparison tool</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- CLOSING -->
+    <section>
+      <h1 style="font-size:2.2em; color:#1e3a8a;">🚀 You've Built Something Real!</h1>
+      <p style="font-size:.9em; color:#4b5563;">
+        From making toast (algorithm) to making charts to building live webpages —
+        you now have the tools to organize, structure, and share your research with the world.
+      </p>
+      <p style="font-size:.8em; color:#374151; margin-top:20px;">
+        <em>"Your page-making skills are the foundation for the full-year final project in Month 11, when you will create a research portfolio."</em>
+      </p>
+      <hr style="border-color:#e5e7eb; margin:24px 0;" />
+      <p style="font-size:.7em; color:#9ca3af;">
+        Months 7–8 of 12 · Document created 2026-06-04 · Preceded by: Months 5–6
+      </p>
+    </section>
+
+  </div><!-- /reveal -->
+
+  <!-- Reveal.js core + plugins -->
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/plugin/highlight/highlight.js"></script>
+  <script>
+    Reveal.initialize({
+      hash:           true,
+      slideNumber:    true,
+      showSlideNumber:'all',
+      transition:     'slide',
+      transitionSpeed: 'default',
+      backgroundTransition: 'fade',
+      width:          1200,
+      height:         700,
+      margin:         0.04,
+      controls:       true,
+      progress:       true,
+      center:         true,
+      touch:          true,
+      keyboard:       true,
+      overview:       true,
+      plugins:        [ RevealHighlight ]
+    });
+  </script>
+</body>
+</html>

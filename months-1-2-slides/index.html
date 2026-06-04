@@ -1,0 +1,755 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>Months 1–2: Research Foundations — Presentation</title>
+
+  <!-- Reveal.js 5.x -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/white.min.css" id="theme" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/highlight/monokai.min.css" />
+
+  <style>
+    /* ── Base tweaks ── */
+    .reveal { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .reveal h1, .reveal h2, .reveal h3 { font-weight: 700; letter-spacing: -0.02em; }
+    .reveal h1 { font-size: 2.4em; }
+    .reveal h2 { font-size: 1.7em; color: #1a56db; border-bottom: 3px solid #1a56db; padding-bottom: .25em; }
+    .reveal h3 { font-size: 1.1em; color: #374151; }
+
+    /* ── Slide layout helpers ── */
+    .reveal .slides section { text-align: left; }
+    .reveal .slides section.title,
+    .reveal .slides section.center { text-align: center; }
+
+    .badge {
+      display: inline-block;
+      padding: .2em .75em;
+      border-radius: 999px;
+      font-size: .72em;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      margin-right: .3em;
+    }
+    .badge-blue   { background: #dbeafe; color: #1e40af; }
+    .badge-yellow { background: #fef3c7; color: #92400e; }
+    .badge-green  { background: #d1fae5; color: #065f46; }
+    .badge-purple { background: #ede9fe; color: #5b21b6; }
+    .badge-red    { background: #fee2e2; color: #991b1b; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2em;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    table { border-collapse: collapse; width: 100%; font-size: .8em; margin: .35em 0; }
+    th { background: #1a56db; color: #fff; padding: .45em .7em; text-align: left; }
+    td { padding: .4em .7em; border-bottom: 1px solid #e5e7eb; }
+    tr:nth-child(even) td { background: #f9fafb; }
+
+    .checklist { list-style: none; padding: 0; }
+    .checklist li { padding: .15em 0; }
+    .checklist li::before { content: "✅ "; }
+
+    .callout {
+      border-left: 5px solid #1a56db;
+      background: #eff6ff;
+      padding: .65em .9em;
+      border-radius: 0 8px 8px 0;
+      font-size: .88em;
+      margin-top: .4em;
+    }
+    .callout-yellow {
+      border-left-color: #f59e0b;
+      background: #fffbeb;
+    }
+    .callout-green {
+      border-left-color: #10b981;
+      background: #ecfdf5;
+    }
+    .callout-red {
+      border-left-color: #ef4444;
+      background: #fef2f2;
+    }
+
+    .reveal .progress span { background: #1a56db; }
+    .reveal .controls button { color: #1a56db; }
+  </style>
+</head>
+<body>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ══════════════════════════════════════════
+           1. TITLE SLIDE
+      ══════════════════════════════════════════ -->
+      <section class="title center">
+        <h1>🔬 Months 1–2</h1>
+        <h2 style="border:none; color:#374151;">Research Foundations</h2>
+        <p style="font-size:1em; color:#6b7280;">
+          <span class="badge badge-blue">Weeks 1–8</span>
+          <span class="badge badge-yellow">Beginner Friendly</span>
+          <span class="badge badge-green">No Prior Experience Needed</span>
+        </p>
+        <p style="margin-top:.8em; font-size:.95em;">
+          <strong>Course Span:</strong> Weeks 1–8 &nbsp;|&nbsp; <strong>Audience:</strong> Absolute beginners<br>
+          <em>Build a rock-solid foundation in asking questions and finding trustworthy sources.</em>
+        </p>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           2. LEARNING OBJECTIVES
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>🎯 Learning Objectives</h2>
+        <p>By the end of Weeks 1–8, you will be able to…</p>
+        <ul>
+          <li>Define <strong>research</strong> in your own words and identify it in everyday life</li>
+          <li>Distinguish between <strong>questions</strong>, <strong>hypotheses</strong>, and <strong>evidence</strong></li>
+          <li>Formulate a <strong>clear, focused, research-worthy question</strong></li>
+          <li><strong>Map a topic visually</strong> to reveal connections and gaps</li>
+          <li>Differentiate <strong>primary, secondary, and tertiary sources</strong></li>
+          <li>Evaluate the reliability of <strong>websites and journals</strong></li>
+          <li>Detect <strong>bias</strong> and assess <strong>trustworthiness</strong> in any source</li>
+          <li><strong>Fact-check three websites</strong> with confidence</li>
+          <li>Create a clean, useful <strong>3-source annotated bibliography</strong></li>
+        </ul>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           3. COURSE MAP
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>🗺️ Course Map: Weeks at a Glance</h2>
+        <table>
+          <thead>
+            <tr><th>Week</th><th>Focus</th><th>Key Activity</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>1</strong></td><td>What Is Research?</td><td>Local researcher interview + mind mapping</td></tr>
+            <tr><td><strong>2</strong></td><td>Questions &amp; Hypotheses</td><td>Turning curiosity into researchable questions</td></tr>
+            <tr><td><strong>3</strong></td><td>Crafting Great Research Questions</td><td>Question workshop + criteria checklist</td></tr>
+            <tr><td><strong>4</strong></td><td>Topic Mind Mapping</td><td>Visual mapping &amp; connecting ideas</td></tr>
+            <tr><td><strong>5</strong></td><td>Primary vs. Secondary Sources</td><td>Source sorting game</td></tr>
+            <tr><td><strong>6</strong></td><td>Reliable Websites &amp; Journals</td><td>Live fact-checking session</td></tr>
+            <tr><td><strong>7</strong></td><td>Bias &amp; Trustworthiness</td><td>Bias bingo + credibility lab</td></tr>
+            <tr><td><strong>8</strong></td><td>Mid-Milestone Assessment</td><td>Fact-check report + annotated bibliography</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           4. MONTH 1 START
+      ══════════════════════════════════════════ -->
+      <section class="center">
+        <h1 style="color:#1a56db;">🔵 Month 1</h1>
+        <h2 style="border:none;">What Is Research?</h2>
+        <p>Weeks 1–4 &nbsp;|&nbsp; Research Foundations &amp; Question Crafting</p>
+        <div class="callout" style="display:inline-block; margin-top:.5em; text-align:left;">
+          <strong>Analogy:</strong> Think of research as being a detective.<br>
+          Gather clues (evidence) → ask suspects (sources) → build a case (findings).
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           5. WEEK 1: KEY DEFINITIONS + EXAMPLES
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 1 — What Counts as Research?</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Definitions</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Research</strong></td><td>A careful, organized process of finding answers by collecting and studying evidence.</td></tr>
+                <tr><td><strong>Evidence</strong></td><td>Facts, data, observations, or testimony that support (or challenge) a claim.</td></tr>
+                <tr><td><strong>Systematic</strong></td><td>Done in a planned, step-by-step way — not random guesswork.</td></tr>
+                <tr><td><strong>Replicable</strong></td><td>Another person could follow your steps and get similar results.</td></tr>
+                <tr><td><strong>Empirical</strong></td><td>Based on observation or experience rather than theory alone.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🔍 Research Is Everywhere</h3>
+            <ul>
+              <li><strong>High school:</strong> Surveying 50 students about school uniforms</li>
+              <li><strong>Community:</strong> Interviewing shop owners about Main Street's history</li>
+              <li><strong>Online:</strong> Comparing prices &amp; reviews across 10 websites before buying</li>
+              <li><strong>Kitchen science:</strong> Testing 3 popcorn brands for kernel yield</li>
+              <li><strong>History:</strong> Reading 5 WWII soldier letters to understand trench life</li>
+            </ul>
+            <div class="callout" style="margin-top:.5em;">
+              <strong>Mini Activity — Research Scavenger Hunt (15 min):</strong><br>
+              Silently list 3 things you did this week that involved research. Share out loud — circle the parts that match the definition!
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           6. WEEK 1 HOMEWORK
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📝 Week 1 — Research Autobiography</h2>
+        <p>Write one paragraph about a real time you did research using <strong>at least three</strong> key terms from this week.</p>
+        <div class="callout">
+          <strong>Template to fill in:</strong><br>
+          • My question was: _______________<br>
+          • I looked at / asked / tested: _______________<br>
+          • What evidence I found: _______________<br>
+          • Was it enough to feel confident? Why or why not?
+        </div>
+        <p style="margin-top:.5em; font-size:.9em;">
+          <em>Share-out tip:</em> Invite volunteers to read their responses. Help the class notice — most people do research all the time without calling it that!
+        </p>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           7. WEEK 2: QUESTIONS & HYPOTHESES
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 2 — Questions, Hypotheses &amp; Evidence</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Definitions</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Research question</strong></td><td>A clear, focused sentence stating exactly what you're trying to find out.</td></tr>
+                <tr><td><strong>Hypothesis</strong></td><td>A testable prediction about what the answer will be.</td></tr>
+                <tr><td><strong>Variable</strong></td><td>Anything that can change or be measured in a study.</td></tr>
+                <tr><td><strong>Independent variable</strong></td><td>The thing you change on purpose (e.g., music vs. no music).</td></tr>
+                <tr><td><strong>Dependent variable</strong></td><td>The thing you measure to see if it was affected (e.g., problems solved).</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🔍 From Question → Hypothesis</h3>
+            <table>
+              <thead><tr><th>Research Question</th><th>Hypothesis</th></tr></thead>
+              <tbody>
+                <tr><td>Does screen light affect sleep quality in teens?</td><td>Teens who use screens within 1 hr of bedtime will report poorer sleep quality.</td></tr>
+                <tr><td>Do plants grow faster with classical music?</td><td>Plants exposed to 2 hrs of classical music daily will grow taller over 4 weeks.</td></tr>
+                <tr><td>Does color of paper affect test scores?</td><td>Students will score slightly higher on tests printed on blue paper vs. white.</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           8. WEEK 2 ACTIVITIES + HOMEWORK
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>✏️ Week 2 — Question Sort &amp; Build a Hypothesis</h2>
+        <div class="callout">
+          <strong>Mini Activity — Question Sort (20 min):</strong><br>
+          Sort these questions and discuss what makes a question researchable:
+          <ul style="margin:.3em 0;">
+            <li>"What happened in World War II?" <span class="badge badge-red">Too broad</span></li>
+            <li>"Do you like pizza or pasta better?" <span class="badge badge-red">Opinion-only</span></li>
+            <li>"Does caffeine improve short-term memory in 10th graders?" <span class="badge badge-green">Good!</span></li>
+            <li>"Is social media good or bad?" <span class="badge badge-yellow">Too vague</span></li>
+          </ul>
+        </div>
+        <h3>📝 Guided Exercise: Build a Hypothesis</h3>
+        <ol>
+          <li>Pick a topic: <em>video games &amp; grades</em> · <em>water temp &amp; hand-washing</em> · <em>homework &amp; stress</em></li>
+          <li>Write a question: <em>"How does [independent variable] affect [dependent variable] in [population]?"</em></li>
+          <li>Flip it into a hypothesis: <em>"I predict that … will [increase/decrease/not change] … because ____."</em></li>
+          <li>Circle the independent variable; underline the dependent.</li>
+        </ol>
+        <div class="callout-yellow" style="margin-top:.4em;">
+          <strong>Week 2 Homework:</strong> Write <strong>three research questions</strong>, choose the best one, turn it into a testable hypothesis, label the variables.
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           9. WEEK 3: GREAT RESEARCH QUESTIONS
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 3 — What Makes a Great Research Question?</h2>
+        <h3>✅ The Good Research Question Checklist</h3>
+        <table>
+          <thead><tr><th>Criterion</th><th>What It Means in Practice</th></tr></thead>
+          <tbody>
+            <tr><td><strong>Clear</strong></td><td>Anyone reading it knows exactly what you mean.</td></tr>
+            <tr><td><strong>Focused</strong></td><td>Narrow enough to answer in the time/space you have.</td></tr>
+            <tr><td><strong>Researchable</strong></td><td>You can find real evidence — facts, data, expert testimony.</td></tr>
+            <tr><td><strong>Complex</strong></td><td>It can't be answered with a simple yes/no or one fact.</td></tr>
+            <tr><td><strong>Relevant</strong></td><td>It matters to someone — you, your community, a field of study.</td></tr>
+          </tbody>
+        </table>
+        <h3 style="margin-top:.5em;">🔍 Before &amp; After: Question Makeovers</h3>
+        <table>
+          <thead><tr><th>Too Broad / Weak</th><th>Stronger Version</th></tr></thead>
+          <tbody>
+            <tr><td>"What is climate change?"</td><td>"How has average winter temperature in Chicago changed between 2000 and 2020?"</td></tr>
+            <tr><td>"Are dogs better than cats?"</td><td>"Do children ages 6–12 report lower anxiety when interacting with therapy dogs vs. cats?"</td></tr>
+            <tr><td>"Is homework good?"</td><td>"How does 30 min of nightly math homework affect quiz scores in 7th-grade algebra?"</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           10. WEEK 3 ACTIVITIES
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>✏️ Week 3 — Question Speed-Dating &amp; Workshop</h2>
+        <div class="two-col">
+          <div>
+            <h3>💬 Question Speed-Dating</h3>
+            <ol>
+              <li>Write your best research question on a sticky note.</li>
+              <li>Place it on someone else's desk.</li>
+              <li>You now have <strong>3 minutes</strong> to apply the checklist and write one suggestion.</li>
+              <li>Rotate 2–3 times, then return to the original author to discuss feedback.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>🤝 The Question Workshop</h3>
+            <ol>
+              <li>Bring 3 sample questions — score each against the checklist (1–5 per criterion).</li>
+              <li>In pairs, workshop each other's Week 2 questions using the checklist.</li>
+              <li><strong>Goal:</strong> One polished, teacher-approved research question.</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           11. WEEK 4: MIND MAPPING
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 4 — Topic Mind Mapping &amp; Connecting Ideas</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Terms</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Mind map</strong></td><td>A visual diagram showing how ideas, subtopics, and questions branch from a central topic.</td></tr>
+                <tr><td><strong>Sub-question</strong></td><td>A smaller question that breaks a big question into manageable parts.</td></tr>
+                <tr><td><strong>Keyword cluster</strong></td><td>Words and phrases to search for when finding sources.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🖍️ Group Mind Map Race (10 min)</h3>
+            <ol>
+              <li>Butcher paper at each table with a broad topic: <em>renewable energy, video game design, school lunches…</em></li>
+              <li>Add everything you know or wonder in 10 minutes.</li>
+              <li>Circle <strong>3 areas</strong> that look like good research questions.</li>
+            </ol>
+            <div class="callout" style="margin-top:.5em;">
+              <strong>Remember:</strong> Mind maps are drafts, not pretty pictures! Model first so students see it's messy and creative.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           12. WEEK 4 EXERCISE + MONTH 1 DELIVERABLE
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📝 Week 4 — My Topic Mind Map &amp; Month 1 Deliverable</h2>
+        <div class="callout">
+          <strong>Guided Exercise — My Topic Mind Map</strong><br>
+          <ol>
+            <li>Write your polished research question in the center.</li>
+            <li>Branch out with subtopics, keywords, people, places, time periods, debates.</li>
+            <li>Add at least:
+              <ul>
+                <li>≥5 related subtopics</li>
+                <li>≥4 possible sources of information</li>
+                <li>≥3 sub-questions you still need to answer</li>
+              </ul>
+            </li>
+          </ol>
+          <em>Reflection prompt (2-min free write):</em> "After mapping my topic, what's one thing I'm most excited to learn?"
+        </div>
+        <h3 style="margin-top:.5em;">📦 Month 1 Deliverable — Research Foundation Pack <span class="badge badge-green">Due Week 5</span></h3>
+        <ul class="checklist">
+          <li>Research Question (1 sentence, include variables)</li>
+          <li>Hypothesis (1 sentence, if applicable)</li>
+          <li>Topic Mind Map (photo or scan)</li>
+          <li>Glossary — 5 terms in your own words</li>
+          <li>Mini-Reflection — What felt hardest? Easiest? Why?</li>
+        </ul>
+        <div class="callout-green" style="margin-top:.3em;">
+          <strong>Grading tip for teachers:</strong> Use ✅/⚠️/❌ checklist on question criteria + 1–5 creativity score on mind map. Feedback matters more than a letter grade at this stage!
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           13. MONTH 2 START
+      ══════════════════════════════════════════ -->
+      <section class="center">
+        <h1 style="color:#d97706;">🟡 Month 2</h1>
+        <h2 style="border:none;">Finding Good Sources</h2>
+        <p>Weeks 5–8 &nbsp;|&nbsp; Source Types, Evaluation, Bias &amp; Assessment</p>
+        <p style="font-size:.9em; color:#6b7280;">
+          From curiosity to credible evidence — learn to find, evaluate, and cite the sources that will power your research.
+        </p>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           14. WEEK 5: SOURCE TYPES
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 5 — Primary vs. Secondary vs. Tertiary Sources</h2>
+        <table>
+          <thead>
+            <tr><th>Type</th><th>Examples</th><th>When to Use</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Primary</strong></td><td>Original data, interviews, lab notes, diaries, speeches, photographs, original research articles</td><td>When you need direct, unfiltered evidence</td></tr>
+            <tr><td><strong>Secondary</strong></td><td>Textbooks, news articles, reviews, documentaries, biographies</td><td>When you need context, summary, or interpretation</td></tr>
+            <tr><td><strong>Tertiary</strong></td><td>Encyclopedias, Wikipedia, dictionaries, almanacs</td><td>When you need a quick fact check or overview</td></tr>
+            <tr><td><strong>Peer-reviewed</strong></td><td>Journal article reviewed by experts before publication</td><td>When you need the highest trust level for academic claims</td></tr>
+          </tbody>
+        </table>
+        <div class="callout" style="margin-top:.5em;">
+          <strong>Sorting Game (in class):</strong> Teams race to classify sources and must justify one answer. Can you spot the "borderline" cases?
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           15. WEEK 5 SORTING + SOURCE DIARY
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>🔍 Sort &amp; Log — Week 5 Practice</h2>
+        <div class="two-col">
+          <div>
+            <h3>📋 Sorting Game — Try These</h3>
+            <ul>
+              <li>Scientist's raw lab notebook → <span class="badge badge-green">Primary</span></li>
+              <li>Textbook chapter on quantum physics → <span class="badge badge-yellow">Secondary</span></li>
+              <li>Recorded interview with a civil rights protestor → <span class="badge badge-green">Primary</span></li>
+              <li>Documentary about climate change → <span class="badge badge-yellow">Secondary</span></li>
+              <li>1907 newspaper article written <em>during</em> the event → <span class="badge badge-green">Primary (for historians)</span></li>
+              <li>2020 history book analyzing that 1907 event → <span class="badge badge-yellow">Secondary</span></li>
+              <li>Wikipedia entry on climate change → <span class="badge badge-red">Tertiary</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>📔 Source Diary (2 days)</h3>
+            <p>Log everything you read, watch, or hear that helps you learn something:</p>
+            <ol>
+              <li>Source type (book, website, interview, video…)</li>
+              <li>Primary or secondary — and why</li>
+              <li>One sentence on what you got from it</li>
+            </ol>
+            <div class="callout-yellow" style="margin-top:.5em;">
+              <strong>Home Bonus:</strong> Find one "borderline" source and argue both sides.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           16. WEEK 6: WEBSITES & JOURNALS
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 6 — Reliable Websites &amp; Journals</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Terms</h3>
+            <ul>
+              <li><strong>Journal</strong> — Periodical where researchers publish new studies</li>
+              <li><strong>Peer review</strong> — Quality check by fellow experts before publication</li>
+              <li><strong>DOI</strong> — Permanent link to an article (like a SSN for research)</li>
+              <li><strong>Scholarly source</strong> — Written by experts, with citations &amp; methodology</li>
+              <li><strong>.edu / .gov / .org</strong> — Clues — but not guarantees — about reliability</li>
+            </ul>
+          </div>
+          <div>
+            <h3>🔎 Anatomy of a Journal Article</h3>
+            <table>
+              <thead><tr><th>Section</th><th>What It Contains</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Abstract</strong></td><td>150–250 word summary (read this first!)</td></tr>
+                <tr><td><strong>Introduction</strong></td><td>Why the study matters &amp; what question it asks</td></tr>
+                <tr><td><strong>Methods</strong></td><td>Exactly how researchers got their data</td></tr>
+                <tr><td><strong>Results</strong></td><td>What the data showed (often with tables/charts)</td></tr>
+                <tr><td><strong>Discussion</strong></td><td>What it all means and what comes next</td></tr>
+                <tr><td><strong>References</strong></td><td>List of sources the authors used</td></tr>
+              </tbody>
+            </table>
+            <div class="callout" style="margin-top:.4em;">
+              <strong>Pro tip:</strong> Read the abstract first — spend time on the full article only if it passes the test!
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           17. WEEK 6: WEBSITE CREDIBILITY CHECKLIST
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>🌐 Week 6 — The 6-Point Website Credibility Checklist</h2>
+        <table>
+          <thead><tr><th>#</th><th>Check</th><th>What to Look For</th></tr></thead>
+          <tbody>
+            <tr><td>1</td><td><strong>Author + credentials</strong></td><td>Is the author named and qualified?</td></tr>
+            <tr><td>2</td><td><strong>Publication date</strong></td><td>Is it current (or appropriately dated)?</td></tr>
+            <tr><td>3</td><td><strong>Sources cited</strong></td><td>Are sources linked and verifiable?</td></tr>
+            <tr><td>4</td><td><strong>Purpose</strong></td><td>Inform? Persuade? Sell? Entertain?</td></tr>
+            <tr><td>5</td><td><strong>Tone</strong></td><td>Calm and factual — or screaming/extreme?</td></tr>
+            <tr><td>6</td><td><strong>Domain</strong></td><td>.edu / .gov → better; doesn't guarantee perfection</td></tr>
+          </tbody>
+        </table>
+        <div class="callout" style="margin-top:.5em;">
+          <strong>Mini Activity — Domain Detectives (7 min):</strong> In pairs, evaluate one assigned website using this checklist. Report your verdict to the class!
+        </div>
+        <h3 style="margin-top:.5em;">📝 Guided Exercise — Website Review</h3>
+        <p>Answer for one website: Who is the author? When was it published? Are sources cited? Hidden agenda? Tone? Domain? Final verdict: <em>Trustworthy / Somewhat useful / Do not use</em>.</p>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           18. WEEK 7: BIAS & TRUSTWORTHINESS
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 7 — Bias &amp; Trustworthiness</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Terms</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Bias</strong></td><td>A tendency to favor one perspective, often unconsciously.</td></tr>
+                <tr><td><strong>Confirmation bias</strong></td><td>Seeking only info that confirms what we already believe.</td></tr>
+                <tr><td><strong>Cherry-picking</strong></td><td>Selecting only evidence that supports your side.</td></tr>
+                <tr><td><strong>Funding bias</strong></td><td>When the payer of a study influences its results.</td></tr>
+                <tr><td><strong>Placebo effect</strong></td><td>Feeling better because you think you're being treated.</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🔍 Bias in Everyday Sources</h3>
+            <ul>
+              <li><strong>Company website</strong> about its own product → likely highlights benefits, hides risks</li>
+              <li><strong>Political advocacy group</strong> on policy → selects the most damning statistics</li>
+              <li><strong>News article</strong> from one cable network → frames with ideological lens</li>
+              <li><strong>Researcher funded by a soda company</strong> on sugar → may downplay health risks</li>
+            </ul>
+            <div class="callout" style="margin-top:.5em;">
+              <strong>Key lesson:</strong> Bias doesn't automatically make a source wrong — but it changes <em>how you read it.</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           19. WEEK 7 ACTIVITY + BIAS AUDIT
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>🎲 Week 7 — Bias Bingo &amp; Bias Audit</h2>
+        <div class="two-col">
+          <div>
+            <h3>🎲 Bias Bingo</h3>
+            <p>Create a 3×3 bingo card with bias types. Read short source descriptions — students mark the bias they spot.</p>
+            <p><strong>Sample call-outs:</strong></p>
+            <ul>
+              <li>"A 2023 article from <em>GreenFuture.org</em> — 'Why We Must Ban All Fossil Fuels by 2025'"</li>
+              <li>"A study on vaping funded by a major tobacco company"</li>
+              <li>"A biography of Abraham Lincoln written by his great-grandson"</li>
+            </ul>
+            <p>First to bingo explains their reasoning!</p>
+          </div>
+          <div>
+            <h3>📝 Bias Audit Exercise</h3>
+            <p>Use the same website from Week 6. Ask:</p>
+            <ol>
+              <li><strong>Who benefits</strong> if people believe this source? (follow the money)</li>
+              <li>What is one detail the author <em>left out</em> that a different viewpoint would include?</li>
+              <li>What word choice (loaded words, absolutes, emotion) reveals the author's perspective?</li>
+              <li>Can you still use this source? How — and with what precautions?</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           20. WEEK 8: MID-MILESTONE ASSESSMENT
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📊 Week 8 — Mid-Milestone Assessment</h2>
+        <div class="two-col">
+          <div>
+            <h3>✅ Assignment A — Fact-Check 3 Websites</h3>
+            <p><strong>Purpose:</strong> Prove you can apply source-evaluation skills independently.</p>
+            <ol>
+              <li>Pick <strong>3 websites</strong> about your research topic.</li>
+              <li>Apply the credibility checklist and bias audit tools.</li>
+              <li>Write one paragraph per website covering:
+                <ul>
+                  <li>What the site claims</li>
+                  <li>Who runs it and why they might care</li>
+                  <li>Whether the evidence backs the claims</li>
+                  <li><strong>Final verdict:</strong> Use it? Use with caution? Avoid?</li>
+                </ul>
+              </li>
+            </ol>
+            <p class="callout-yellow" style="margin-top:.3em;"><strong>Format:</strong> One Word/Google Doc, 800–1,200 words total.</p>
+          </div>
+          <div>
+            <h3>✅ Assignment B — 3-Source Annotated Bibliography</h3>
+            <p><strong>Mix required:</strong></p>
+            <ul>
+              <li>1 primary source (where possible)</li>
+              <li>1 secondary source</li>
+              <li>1 scholarly journal article (or high-quality .gov/.edu web source)</li>
+            </ul>
+            <div class="callout" style="margin-top:.4em;">
+              <strong>Annotation format per source:</strong><br>
+              1. What is this source about?<br>
+              2. What kind of source is it?<br>
+              3. How will you use it in your research?<br>
+              4. Any cautions about bias or reliability?
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           21. FINAL DELIVERABLE CHECKLIST
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📦 Single Portfolio Document — Due End of Week 8</h2>
+        <p>Submit ONE document (Google Doc, Word, or printed):</p>
+        <ul class="checklist" style="font-size:.95em;">
+          <li>Fact-check report on 3 websites (1–2 pages)</li>
+          <li>Annotated bibliography with 3 sources (~1 page per source, properly formatted)</li>
+          <li>Updated research question and hypothesis (if revised)</li>
+          <li>One-paragraph reflection: "What was hardest about finding good sources, and what strategy helped most?"</li>
+        </ul>
+        <h3 style="margin-top:.5em;">📈 Grading Summary</h3>
+        <table>
+          <thead><tr><th>Assignment</th><th>Weight</th></tr></thead>
+          <tbody>
+            <tr><td>Research Foundation Pack (Month 1)</td><td>25%</td></tr>
+            <tr><td>Fact-Check 3 Websites</td><td>25%</td></tr>
+            <tr><td>3-Source Annotated Bibliography</td><td>30%</td></tr>
+            <tr><td>Participation &amp; Weekly Exercises</td><td>20%</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           22. QUICK-REFERENCE CHEAT SHEET
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📋 Quick-Reference Cheat Sheet</h2>
+        <div class="two-col">
+          <div>
+            <h3>💡 Good Research Question Formula</h3>
+            <div class="callout">
+              How does <strong>[independent variable]</strong> affect <strong>[dependent variable]</strong> in <strong>[who/what]</strong>?
+            </div>
+            <h3 style="margin-top:.5em;">📶 Source Hierarchy</h3>
+            <ol style="font-size:.88em;">
+              <li>Peer-reviewed journal articles</li>
+              <li>.edu and .gov sources</li>
+              <li>Reputable .org websites</li>
+              <li>Books from established publishers</li>
+              <li>News articles (check original study!)</li>
+              <li>Blogs &amp; social media</li>
+              <li>Wikipedia (start here, never end here)</li>
+            </ol>
+          </div>
+          <div>
+            <h3>✅ The 6-Point Website Check</h3>
+            <ol style="font-size:.88em;">
+              <li>Author + credentials</li>
+              <li>Publication date</li>
+              <li>Cited sources</li>
+              <li>Purpose (inform? sell? persuade?)</li>
+              <li>Tone (calm or extreme?)</li>
+              <li>Domain (.edu, .gov = better)</li>
+            </ol>
+            <div class="callout-green" style="margin-top:.5em;">
+              <strong>Annotation fill-in:</strong><br>
+              • What it is:<br>
+              • Source type:<br>
+              • How I'll use it:<br>
+              • One caution:
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           23. TEACHING TIPS SUMMARY
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>💡 Teaching Tips — Whole-Section Summary</h2>
+        <ul class="checklist">
+          <li><strong>Celebrate "I don't know."</strong> Beginners think researchers know everything — correct this myth early.</li>
+          <li><strong>Use local examples.</strong> Interview the librarian, a journalist, or a grad student. Real people make research real.</li>
+          <li><strong>Reduce jargon creep.</strong> One new term per lesson max, then revisit it for a week.</li>
+          <li><strong>Model vulnerability.</strong> Share a time you found a bad source and believed it — explain how you caught the mistake.</li>
+          <li><strong>Build citations early.</strong> Even if ungraded, make formatting a weekly muscle memory exercise.</li>
+          <li><strong>Keep energy playful.</strong> Use games, sorting races, speed-dating, and visual tools. Research training can (and should) be fun.</li>
+        </ul>
+        <div class="callout" style="margin-top:.5em;">
+          <strong>Resources:</strong> CRAP Test · Google Advanced Search (site:.edu, filetype:pdf) · Khan Academy "Introduction to evaluating information" · Purdue OWL for citations
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           24. END-OF-MILESTONE REFLECTION + CLOSE
+      ══════════════════════════════════════════ -->
+      <section class="center">
+        <h1 style="color:#1a56db;">🔄 End-of-Milestone Reflection</h1>
+        <p style="font-size:1em;">
+          <em>Answer honestly — this is for you, not for a grade:</em>
+        </p>
+        <ol style="font-size:.95em; text-align:left; display:inline-block;">
+          <li>What's one thing about research you thought was true that now seems different?</li>
+          <li>Name one skill you feel more confident doing today than eight weeks ago.</li>
+          <li>What's one part of finding sources that still feels fuzzy or frustrating?</li>
+          <li>Who is one person whose work has helped you understand your topic better?</li>
+        </ol>
+        <h2 style="border:none; color:#374151; margin-top:1em;">You've built your foundation. Now go find some sources! 🚀</h2>
+        <p style="color:#6b7280; font-size:.8em;">Document created: 2026-06-04 &nbsp;|&nbsp; Course Phase: Months 1–2 of 12</p>
+      </section>
+
+    </div><!-- /.slides -->
+  </div><!-- /.reveal -->
+
+  <!-- Reveal.js JS + plugins -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/notes/notes.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/highlight/highlight.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      center: false,
+      transition: 'slide',
+      transitionSpeed: 'default',
+      backgroundTransition: 'fade',
+      controls: true,
+      progress: true,
+      slideNumber: 'c/t',
+      width: 1100,
+      margin: 0.2,
+
+      // Plugins
+      plugins: [ RevealNotes, RevealHighlight ],
+
+      // Speaker notes will be kept minimal/none for student-facing deck
+      notes: { showNotes: false }
+    });
+  </script>
+</body>
+</html>

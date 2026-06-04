@@ -1,0 +1,1009 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>Months 5–6: Quantitative Methods & Data Organization — Presentation</title>
+
+  <!-- Reveal.js 5.x -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/white.min.css" id="theme" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/highlight/monokai.min.css" />
+
+  <style>
+    /* ── Base tweaks ── */
+    .reveal { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .reveal h1, .reveal h2, .reveal h3 { font-weight: 700; letter-spacing: -0.02em; }
+    .reveal h1 { font-size: 2.4em; }
+    .reveal h2 { font-size: 1.7em; color: #1a56db; border-bottom: 3px solid #1a56db; padding-bottom: .25em; }
+    .reveal h3 { font-size: 1.1em; color: #374151; }
+
+    /* ── Slide layout helpers ── */
+    .reveal .slides section { text-align: left; }
+    .reveal .slides section.title,
+    .reveal .slides section.center { text-align: center; }
+
+    .badge {
+      display: inline-block;
+      padding: .2em .75em;
+      border-radius: 999px;
+      font-size: .72em;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      margin-right: .3em;
+    }
+    .badge-blue   { background: #dbeafe; color: #1e40af; }
+    .badge-yellow { background: #fef3c7; color: #92400e; }
+    .badge-green  { background: #d1fae5; color: #065f46; }
+    .badge-purple { background: #ede9fe; color: #5b21b6; }
+    .badge-red    { background: #fee2e2; color: #991b1b; }
+    .badge-orange { background: #ffedd5; color: #9a3412; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2em;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    table { border-collapse: collapse; width: 100%; font-size: .8em; margin: .35em 0; }
+    th { background: #1a56db; color: #fff; padding: .45em .7em; text-align: left; }
+    td { padding: .4em .7em; border-bottom: 1px solid #e5e7eb; }
+    tr:nth-child(even) td { background: #f9fafb; }
+
+    .checklist { list-style: none; padding: 0; }
+    .checklist li { padding: .15em 0; }
+    .checklist li::before { content: "✅ "; }
+
+    .callout {
+      border-left: 5px solid #1a56db;
+      background: #eff6ff;
+      padding: .65em .9em;
+      border-radius: 0 8px 8px 0;
+      font-size: .88em;
+      margin-top: .4em;
+    }
+    .callout-yellow {
+      border-left-color: #f59e0b;
+      background: #fffbeb;
+    }
+    .callout-green {
+      border-left-color: #10b981;
+      background: #ecfdf5;
+    }
+    .callout-red {
+      border-left-color: #ef4444;
+      background: #fef2f2;
+    }
+    .callout-orange {
+      border-left-color: #f97316;
+      background: #fff7ed;
+    }
+
+    .reveal .progress span { background: #f97316; }
+    .reveal .controls button { color: #f97316; }
+  </style>
+</head>
+<body>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- ══════════════════════════════════════════
+           1. TITLE SLIDE
+      ══════════════════════════════════════════ -->
+      <section class="title center">
+        <h1>📊 Months 5–6</h1>
+        <h2 style="border:none; color:#374151;">Quantitative Methods & Data Organization</h2>
+        <p style="font-size:1em; color:#6b7280;">
+          <span class="badge badge-blue">Weeks 17–24</span>
+          <span class="badge badge-yellow">Beginner Friendly</span>
+          <span class="badge badge-orange">Numbers & Spreadsheets</span>
+        </p>
+        <p style="margin-top:.8em; font-size:.95em;">
+          <strong>Course Span:</strong> Weeks 17–24 &nbsp;|&nbsp; <strong>Audience:</strong> Absolute beginners<br>
+          <em>From raw numbers to clean tables: design a survey, run an experiment, read statistics, build charts, and organize real data.</em>
+        </p>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           2. LEARNING OBJECTIVES
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>🎯 Learning Objectives</h2>
+        <p>By the end of Weeks 17–24, you will be able to…</p>
+        <ul>
+          <li>Design a short, <strong>unbiased survey</strong> with 5 questions</li>
+          <li>Explain the difference between a <strong>survey</strong> and a <strong>simple experiment</strong></li>
+          <li>Calculate and interpret <strong>basic statistics</strong>: percentages, mean, median, mode</li>
+          <li>Read and create <strong>bar, pie, and line charts</strong> from a small dataset</li>
+          <li>Enter and organize data in a <strong>spreadsheet</strong></li>
+          <li>Spot common <strong>data quality problems</strong>: typos, missing values, outliers, duplicates</li>
+          <li>Clean a messy sample dataset and produce a <strong>readable table</strong></li>
+          <li>Document your data steps so another person could <strong>reproduce your work</strong></li>
+        </ul>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           3. COURSE MAP
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>🗺️ Course Map: Weeks at a Glance</h2>
+        <table>
+          <thead>
+            <tr><th>Week</th><th>Focus</th><th>Key Activity</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>17</strong></td><td>Surveys &amp; Simple Experiments</td><td>Survey design lab</td></tr>
+            <tr><td><strong>18</strong></td><td>Asking Good Quantitative Questions</td><td>Question quality audit</td></tr>
+            <tr><td><strong>19</strong></td><td>Percentages, Averages &amp; Basic Stats</td><td>Stat-of-your-life worksheet</td></tr>
+            <tr><td><strong>20</strong></td><td>Month 5 Mid-Point Check</td><td>Data collection day + check</td></tr>
+            <tr><td><strong>21</strong></td><td>From Data to Charts</td><td>Chart makeover studio</td></tr>
+            <tr><td><strong>22</strong></td><td>Spreadsheet Basics &amp; Clean Tables</td><td>Spreadsheet bootcamp</td></tr>
+            <tr><td><strong>23</strong></td><td>Spotting &amp; Fixing Messy Data</td><td>Data detective lab</td></tr>
+            <tr><td><strong>24</strong></td><td>Month 6 Wrap-Up</td><td>Cleaned dataset + documentation due</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           4. MONTH 5 START
+      ══════════════════════════════════════════ -->
+      <section class="center">
+        <h1 style="color:#f59e0b;">🟡 Month 5</h1>
+        <h2 style="border:none;">Quantitative Methods</h2>
+        <p>Weeks 17–20 &nbsp;|&nbsp; From human stories to <strong>numbers, measurements, and surveys</strong></p>
+        <div class="callout" style="display:inline-block; margin-top:.5em; text-align:left;">
+          <strong>The shift:</strong> Month 3–4 taught us to listen to stories. Month 5–6 teaches us to <em>count, compare, and organize</em>.
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           5. WEEK 17: SURVEYS & SIMPLE EXPERIMENTS
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 17 — Surveys &amp; Simple Experiments</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Definitions</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Plain-English</th><th>Example</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Survey</strong></td><td>Questions to many people</td><td>50 classmates: hours of sleep</td></tr>
+                <tr><td><strong>Experiment</strong></td><td>Controlled test of change</td><td>Music vs. silence &amp; quiz scores</td></tr>
+                <tr><td><strong>Variable</strong></td><td>Anything measurable</td><td>Sleep hours, score, music/no music</td></tr>
+                <tr><td><strong>Sample</strong></td><td>People you actually study</td><td>The 50 classmates you survey</td></tr>
+                <tr><td><strong>Population</strong></td><td>Everyone you care about</td><td>All high school students at your school</td></tr>
+                <tr><td><strong>Bias</strong></td><td>Skewed results from design</td><td>Surveying only friends</td></tr>
+                <tr><td><strong>Control group</strong></td><td>No treatment / for comparison</td><td>Students who study in silence</td></tr>
+                <tr><td><strong>Treatment</strong></td><td>What you’re testing</td><td>Listening to music while studying</td></tr>
+                <tr><td><strong>Response rate</strong></td><td>% who complete the survey</td><td>30/50 = 60%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>⚖️ Surveys vs. Experiments</h3>
+            <table>
+              <thead><tr><th>Feature</th><th>Survey</th><th>Experiment</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Goal</strong></td><td>What people think/do</td><td>Does one thing <em>cause</em> a change?</td></tr>
+                <tr><td><strong>Role</strong></td><td>Ask and record</td><td>Manipulate and measure</td></tr>
+                <tr><td><strong>Control group?</strong></td><td>Not needed</td><td>Yes, best practice</td></tr>
+                <tr><td><strong>Sample size</strong></td><td>Can be large</td><td>Often smaller, but controlled</td></tr>
+                <tr><td><strong>Best for</strong></td><td>Opinions, habits, self-reports</td><td>Cause-and-effect questions</td></tr>
+              </tbody>
+            </table>
+            <div class="callout">
+              <strong>Takeaway:</strong> Both produce data. Both can be rigorous — if designed carefully.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           6. WEEK 17 ACTIVITY + HOMEWORK
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>✏️ Week 17 — Survey Brainstorm Carousel &amp; First Survey Draft</h2>
+        <div class="two-col">
+          <div>
+            <h3>🔬 Mini Activity — Survey Brainstorm Carousel (20 min)</h3>
+            <ol>
+              <li>Post <strong>4 sheets</strong> around the room: <em>cafeteria food</em>, <em>study habits</em>, <em>after-school activities</em>, <em>weekend screen time</em>.</li>
+              <li>Students rotate, writing <strong>one question per sticky note</strong> per sheet.</li>
+              <li>Each group reviews one sheet and <strong>circles their top 3</strong> questions.</li>
+              <li>Whole-class share: what makes a good survey question?</li>
+            </ol>
+            <div class="callout-yellow">
+              <strong>Teacher tip:</strong> Use this to surface common mistakes before students write their own survey.
+            </div>
+          </div>
+          <div>
+            <h3>📝 Guided Exercise — Design Your First Survey</h3>
+            <p><strong>Requirements:</strong></p>
+            <ul>
+              <li>At least <strong>3 multiple-choice</strong> questions</li>
+              <li>At least <strong>1 short open-ended</strong> response</li>
+              <li>At least <strong>1 demographic</strong> question (grade, age, etc.)</li>
+              <li>Every question: <strong>clear, neutral, answerable</strong></li>
+            </ul>
+            <p><strong>Quality checklist categories:</strong></p>
+            <ul class="checklist">
+              <li>Neutral? (Not leading)</li>
+              <li>Clear? (One idea per question)</li>
+              <li>Answerable?</li>
+              <li>Good survey question?</li>
+            </ul>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Week 17 Homework:</strong> Finalize your 5-question survey. Test it with 2–3 classmates. Note what was confusing. Revise before Week 18.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           7. WEEK 18: FIX BAD QUESTIONS + EXPERIMENT
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 18 — Better Questions &amp; Simple Experiments</h2>
+        <div class="two-col">
+          <div>
+            <h3>🛠️ Mini Activity — Fix the Bad Question (15 min)</h3>
+            <table>
+              <thead><tr><th>Bad Question</th><th>Problem</th><th>Rewritten</th></tr></thead>
+              <tbody>
+                <tr><td>"Do you <em>always</em> use social media?"</td><td>Vague, yes/no trap</td><td>"On a typical weekday, how much time do you spend on social media?"</td></tr>
+                <tr><td>"How old are you: 12, 13, 15, or 17?"</td><td>Gaps, weird ordering</td><td>"What is your age? ___" or full range</td></tr>
+                <tr><td>"Do you <em>agree that homework is bad</em>?"</td><td>Leading</td><td>"How many hours of homework do you have on a typical school night?"</td></tr>
+                <tr><td>"What is your <em>grade and GPA</em>?"</td><td>Two questions in one</td><td>Split into two questions</td></tr>
+                <tr><td>"Do you like pizza, pasta, burgers, or salad?"</td><td>No "none of these"</td><td>Add: "Other: ______"</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🧪 Guided Exercise — Build a Simple Classroom Experiment</h3>
+            <p><strong>Template:</strong></p>
+            <pre style="background:#f9fafb; padding:.6em .9em; border-radius:8px; font-size:.82em; overflow:auto;">RESEARCH QUESTION:
+Does ________________ affect ________________?
+
+TREATMENT:
+_______________________________________________
+
+CONTROL GROUP:
+_______________________________________________
+
+HOW I WILL MEASURE THE RESULT:
+I will measure ________________________________
+using _________________________________________
+
+SAMPLE:
+How many people? __________
+How will I assign people? __________</pre>
+            <div class="callout-green" style="margin-top:.5em;">
+              <strong>Example:</strong> Does 5 minutes of stretching before running affect how many laps someone can complete in 10 minutes?
+            </div>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Homework:</strong> Final survey + one-paragraph experiment plan using the template. <em>Due start of Week 19.</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           8. WEEK 19: PERCENTAGES, AVERAGES & BASIC STATS
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 19 — Percentages, Averages &amp; Basic Stats</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Definitions</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Plain-English</th><th>Example</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Percentage</strong></td><td>Number out of 100</td><td>35/50 = <strong>70%</strong></td></tr>
+                <tr><td><strong>Frequency</strong></td><td>How often something occurs</td><td>12 students chose "blue"</td></tr>
+                <tr><td><strong>Distribution</strong></td><td>How data is spread</td><td>Most chose 3, one chose 7</td></tr>
+                <tr><td><strong>Mean</strong></td><td>Add all, divide by count</td><td>(3+5+7+5+3) ÷ 5 = <strong>4.6</strong></td></tr>
+                <tr><td><strong>Median</strong></td><td>Middle value when sorted</td><td>1, 2, <strong>4</strong>, 7, 9 → median = 4</td></tr>
+                <tr><td><strong>Mode</strong></td><td>Most common value</td><td>blue, blue, blue → mode = blue</td></tr>
+                <tr><td><strong>Range</strong></td><td>Highest − lowest</td><td>9 − 1 = 8</td></tr>
+                <tr><td><strong>Outlier</strong></td><td>Value far outside the group</td><td>18 hrs sleep when others sleep 5–8</td></tr>
+                <tr><td><strong>Proportion</strong></td><td>Part of a whole</td><td>1/4 = 0.25 = 25%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>😲 Mean vs. Median vs. Mode — One Data Set</h3>
+            <p>Data set: 3, 5, 5, 5, 7, 7, <strong>100</strong></p>
+            <table>
+              <thead><tr><th>Measure</th><th>How</th><th>Result</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Mean</strong></td><td>Add &amp; divide: 132 ÷ 7</td><td><strong>≈ 18.9</strong></td></tr>
+                <tr><td><strong>Median</strong></td><td>Middle value when sorted</td><td><strong>5</strong></td></tr>
+                <tr><td><strong>Mode</strong></td><td>Most common value</td><td><strong>5</strong></td></tr>
+              </tbody>
+            </table>
+            <div class="callout-red">
+              <strong>Insight:</strong> The outlier (100) pulls the mean way up. Median is often more "honest" when data has extreme values.
+            </div>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Teacher tip:</strong> Use salary examples or house prices — numbers with a few extreme values — to show why median is often more useful than mean in real life.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           9. WEEK 19 ACTIVITY + HOMEWORK
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>✏️ Week 19 — Stat of Your Life &amp; Class Calculations</h2>
+        <div class="two-col">
+          <div>
+            <h3>⚠️ Mini Activity — Stat of Your Life (15 min)</h3>
+            <ol>
+              <li>Choose one piece of data from your own life (hours of sleep, texts sent per day, cups of coffee, pages read for fun).</li>
+              <li>Predict your own <strong>mean, median, and mode</strong> for the past 7 days.</li>
+              <li>Write predictions on a sticky note under that stat on the board.</li>
+              <li>Compare: which stats varied the most across the class, and why?</li>
+            </ol>
+          </div>
+          <div>
+            <h3>🔢 Guided Exercise — Calculate from a Class Dataset</h3>
+            <p><strong>Sleep data (n = 15):</strong></p>
+            <pre style="background:#f9fafb; padding:.6em .9em; border-radius:8px; font-size:.82em; overflow:auto;">6, 7, 5, 8, 7, 6, 9, 6, 7, 5, 8, 7, 6, 7, 10</pre>
+            <ol>
+              <li>What is the <strong>mean</strong>? <span class="badge badge-green">≈ 6.93 hours</span></li>
+              <li>What is the <strong>median</strong>? <span class="badge badge-green">7 (8th value)</span></li>
+              <li>What is the <strong>mode</strong>? <span class="badge badge-green">7 (×4)</span></li>
+              <li>What is the <strong>range</strong>? <span class="badge badge-green">10 − 5 = 5</span></li>
+              <li>Is there an <strong>outlier</strong>? What would happen to the mean if you removed it?</li>
+              <li>What <strong>percent</strong> of students got at least 7 hours?</li>
+            </ol>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Homework:</strong> Collect ≥15 responses to one of your survey questions. Bring raw data to Week 20. Write 1 paragraph predicting your statistics and why. <em>Due Week 20.</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           10. WEEK 20: DATA COLLECTION DAY
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 20 — Month 5 Mid-Point Check: Data Collection Day</h2>
+        <div class="two-col">
+          <div>
+            <h3>🎯 Teaching Tips</h3>
+            <ul>
+              <li><strong>Structured collection:</strong> Students circulate and survey exactly 10–15 classmates during class — guarantees response rates.</li>
+              <li><strong>Anonymous by default:</strong> Unless there is a clear reason, encourage anonymous surveys to increase honesty.</li>
+              <li><strong>Debrief immediately:</strong> Ask which questions were hard, skipped, or surprising.</li>
+            </ul>
+            <h3>🗣️ Quick Debrief Circle (10 min)</h3>
+            <ol>
+              <li>"Which question was easiest to answer? Why?"</li>
+              <li>"Which question was hardest or most confusing?"</li>
+              <li>"Did you notice any patterns as you collected responses? What surprised you?"</li>
+            </ol>
+          </div>
+          <div>
+            <h3>📝 Guided Exercise — Tally Your Raw Responses</h3>
+            <p><strong>Template (one per survey question):</strong></p>
+            <pre style="background:#f9fafb; padding:.6em .9em; border-radius:8px; font-size:.78em; overflow:auto;">QUESTION 1 RESPONSES
+====================
+A. _________________ |||||||| = ___ responses
+B. _________________ |||||||  = ___ responses
+C. _________________ |||||    = ___ responses
+D. _________________ |||      = ___ responses
+Other: ____________ ||        = ___ responses
+
+Total responses: ___________
+
+One-sentence observation:
+The most common answer was _______, chosen by ___%.</pre>
+            <div class="callout">
+              <strong>Teacher check:</strong> Before week ends, verify response counts look correct and that every question has answers.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           11. MONTH 5 ASSESSMENT
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📊 Month 5 — Assessment &amp; Grading Guidance</h2>
+        <div class="two-col">
+          <div>
+            <h3>🛠️ Tools &amp; Timing</h3>
+            <table>
+              <thead><tr><th>Tool</th><th>Purpose</th></tr></thead>
+              <tbody>
+                <tr><td>Survey design peer review</td><td>Formative — clarity &amp; bias</td></tr>
+                <tr><td>Question quality checklist</td><td>Formative — accuracy</td></tr>
+                <tr><td>Stat calculations worksheet</td><td>Formative — percentage, mean, median, mode</td></tr>
+              </tbody>
+            </table>
+            <h3 style="margin-top:.5em;">📦 Summative Deliverables</h3>
+            <ul>
+              <li><strong>5-Question Survey</strong> <span class="badge badge-blue">20%</span></li>
+              <li><strong>Data Collection Record</strong> <span class="badge badge-blue">15%</span></li>
+              <li><strong>One-Page Statistical Summary</strong> <span class="badge badge-green">30%</span></li>
+              <li><strong>Experiment Plan Draft</strong> <span class="badge badge-blue">20%</span></li>
+              <li><strong>Participation &amp; Weekly Exercises</strong> <span class="badge badge-yellow">15%</span></li>
+            </ul>
+          </div>
+          <div>
+            <h3>✅ One-Page Statistical Summary Checklist</h3>
+            <ul class="checklist">
+              <li>Uses <strong>at least one percentage</strong></li>
+              <li>Uses <strong>one measure of central tendency</strong></li>
+              <li>Every number has a <strong>clear label</strong></li>
+              <li>Includes a <strong>plain-English interpretation</strong></li>
+            </ul>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Common mistake:</strong> Dropping a number without saying what it means. Always ask: "So what?"
+            </div>
+            <div class="callout-green" style="margin-top:.4em;">
+              <strong>Grading tip:</strong> Many beginners freeze at numbers. Celebrate the first correct calculation — then move on.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           12. MONTH 6 START
+      ══════════════════════════════════════════ -->
+      <section class="center">
+        <h1 style="color:#ea580c;">🟠 Month 6</h1>
+        <h2 style="border:none;">Data Organization</h2>
+        <p>Weeks 21–24 &nbsp;|&nbsp; From raw data to <strong>charts, spreadsheets, and clean tables</strong></p>
+        <div class="callout" style="display:inline-block; margin-top:.5em; text-align:left;">
+          <strong>Bridge from Month 5:</strong> "We collected and calculated. Now we'll <em>organize, visualize, and clean</em> — skills that every job actually hires for."
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           13. WEEK 21: CHARTS
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 21 — From Data to Charts</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Chart Vocabulary</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Plain-English</th><th>Example</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Bar chart</strong></td><td>Bars compare categories</td><td>Students by favorite snack</td></tr>
+                <tr><td><strong>Pie chart</strong></td><td>Shares of a whole</td><td>40% pizza, 25% salad…</td></tr>
+                <tr><td><strong>Line graph</strong></td><td>Connects points over time</td><td>Test scores across 4 exams</td></tr>
+                <tr><td><strong>X-axis</strong></td><td>Horizontal axis / category</td><td>Snack types</td></tr>
+                <tr><td><strong>Y-axis</strong></td><td>Vertical axis / count</td><td>Number of students</td></tr>
+                <tr><td><strong>Legend / key</strong></td><td>Explains colors or symbols</td><td>Blue = 2024, Orange = 2025</td></tr>
+                <tr><td><strong>Scale</strong></td><td>Numbers showing magnitude</td><td>Y-axis 0–30 in steps of 5</td></tr>
+                <tr><td><strong>Distortion</strong></td><td>Misleading design</td><td>Axis starting at 95 to exaggerate</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🔍 Chart Type Cheat Sheet</h3>
+            <table>
+              <thead><tr><th>Question You're Asking</th><th>Best Chart Type</th></tr></thead>
+              <tbody>
+                <tr><td>"Which category has the most?"</td><td><span class="badge badge-blue">Bar chart</span></td></tr>
+                <tr><td>"What portion of the whole?"</td><td><span class="badge badge-green">Pie chart</span></td></tr>
+                <tr><td>"How did something change over time?"</td><td><span class="badge badge-purple">Line graph</span></td></tr>
+                <tr><td>"How are two things related?"</td><td><span class="badge badge-yellow">Scatter plot</span></td></tr>
+              </tbody>
+            </table>
+            <div class="callout" style="margin-top:.5em;">
+              <strong>Golden rules:</strong> Title everything. Label every axis. Match the chart to the question.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           14. WEEK 21 ACTIVITY + HOMEWORK
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>✏️ Week 21 — Chart Makeover Studio &amp; Three Charts Challenge</h2>
+        <div class="two-col">
+          <div>
+            <h3>🎨 Mini Activity — Chart Makeover Studio (20 min)</h3>
+            <p><strong>Preparation:</strong> Display a "bad" chart (bad labels, 3D pie, truncated axis starting at 90, no legend).</p>
+            <ol>
+              <li>Pairs diagnose <strong>at least 3 problems</strong>.</li>
+              <li>Each pair <strong>sketches a redesigned</strong> version.</li>
+              <li><strong>Gallery walk:</strong> leave redesigns on desks; each student leaves one sticky-note compliment per table.</li>
+              <li>Discuss: which redesign was clearest, and why?</li>
+            </ol>
+            <p><strong>Bad chart examples:</strong></p>
+            <ul>
+              <li>Pie chart with 12 tiny slices and no labels</li>
+              <li>Line graph with no legend</li>
+              <li>Bar chart with axis starting at 90 instead of 0</li>
+            </ul>
+          </div>
+          <div>
+            <h3>📊 Guided Exercise — Draw Three Charts</h3>
+            <p><strong>Data — favorite free-time activity (n = 20):</strong></p>
+            <table>
+              <thead><tr><th>Activity</th><th>Students</th></tr></thead>
+              <tbody>
+                <tr><td>Video games</td><td>8</td></tr>
+                <tr><td>Reading</td><td>4</td></tr>
+                <tr><td>Sports / exercise</td><td>5</td></tr>
+                <tr><td>Social media</td><td>2</td></tr>
+                <tr><td>Art / music / hobbies</td><td>1</td></tr>
+              </tbody>
+            </table>
+            <ol>
+              <li><strong>Bar chart</strong> comparing categories</li>
+              <li><strong>Pie chart</strong> showing percentages; label each slice</li>
+              <li><strong>Line graph:</strong> imagine repeating this survey monthly for 6 months; sketch how "sports / exercise" might change over time</li>
+            </ol>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Homework:</strong> Take your survey data from Week 20. Create <strong>two different charts</strong>. Write 2–3 sentences explaining what they show. <em>Due Week 22.</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           15. WEEK 22: SPREADSHEET BASICS
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 22 — Spreadsheet Basics &amp; Clean Tables</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Spreadsheet Vocabulary</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Plain-English</th><th>Example</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Spreadsheet</strong></td><td>Digital rows + columns for data</td><td>Google Sheets, Excel</td></tr>
+                <tr><td><strong>Cell</strong></td><td>Single box / grid unit</td><td>C3 = Column C, Row 3</td></tr>
+                <tr><td><strong>Column</strong></td><td>Vertical set for one variable</td><td>Column B = "Favorite Color"</td></tr>
+                <tr><td><strong>Row</strong></td><td>Horizontal set / one response</td><td>Row 5 = one student’s answers</td></tr>
+                <tr><td><strong>Formula</strong></td><td>Starts with = ; does math</td><td>=SUM(B2:B21)</td></tr>
+                <tr><td><strong>Function</strong></td><td>Built-in shortcut formula</td><td>=AVERAGE(D2:D21)</td></tr>
+                <tr><td><strong>Header row</strong></td><td>Row 1: column names</td><td>Name, Age, Score</td></tr>
+                <tr><td><strong>Freeze panes</strong></td><td>Lock top rows while scrolling</td><td>Keeps headers visible</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🔐 Spreadsheet Golden Rules</h3>
+            <ol>
+              <li><strong>One header row only.</strong> Row 1 = variable names.</li>
+              <li><strong>One response per row.</strong> Every row = one person/unit.</li>
+              <li><strong>One variable per column.</strong> Split "Gender / Age" into two columns.</li>
+              <li><strong>No empty rows or columns in the middle.</strong> Keep the data block solid.</li>
+              <li><strong>No calculations in raw data.</strong> Do math in a separate summary section or sheet.</li>
+              <li><strong>Save clearly.</strong> Name like <code>LastName_SurveyData_Month5</code>.</li>
+            </ol>
+            <p><strong>Good vs. messy:</strong></p>
+            <table>
+              <thead><tr><th>Good</th><th>Messy</th></tr></thead>
+              <tbody>
+                <tr><td>Row 1: Q1, Q2, Q3, Age, Grade</td><td>(Merged cells, logos, colors)</td></tr>
+                <tr><td>Every row below = one response</td><td>Sporadic blank rows</td></tr>
+                <tr><td>No totals mixed in</td><td>Totals inserted between data rows</td></tr>
+                <tr><td>One variable per column</td><td>"Snack / Drink / Price" in one column</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           16. WEEK 22 ACTIVITY + HOMEWORK
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>✏️ Week 22 — Spreadsheet Bootcamp &amp; Your Data</h2>
+        <div class="two-col">
+          <div>
+            <h3>💻 Mini Activity — Spreadsheet Bootcamp (25 min)</h3>
+            <p><strong>Tasks (students follow along):</strong></p>
+            <ol>
+              <li><strong>Create</strong> new spreadsheet: 5 columns, 11 rows (1 header + 10 responses).</li>
+              <li><strong>Header row:</strong> Name, Hours of Sleep, Favorite Snack, Screen Time (hrs), One Word for Today.</li>
+              <li><strong>Fill in</strong> sample data for 10 fake students.</li>
+              <li><strong>Freeze</strong> the top row: <code>Data → Freeze → 1 row</code>.</li>
+              <li><strong>Use a formula:</strong> <code>=AVERAGE(C2:C11)</code> for one numeric column.</li>
+              <li><strong>Sort</strong> by one column (e.g., Sleep).</li>
+              <li><strong>Format</strong> header row: bold, background color, white text.</li>
+            </ol>
+            <div class="callout">
+              <strong>Teacher tip:</strong> Most beginners get stuck on formula syntax — <em>"=" first, then the function name</em>.
+            </div>
+          </div>
+          <div>
+            <h3>📝 Guided Exercise — Import &amp; Organize Your Data</h3>
+            <ol>
+              <li>Create a new spreadsheet.</li>
+              <li>Type your survey's 5 questions as column headers in Row 1.</li>
+              <li>Transfer raw survey responses into cells below.</li>
+              <li><strong>Check:</strong> one response per row? All columns labeled?</li>
+              <li>Add a <strong>summary section</strong> at the bottom or on Sheet 2:
+                <ul>
+                  <li>Count of total responses: <code>=COUNTA(A2:A20)</code></li>
+                  <li>Percentage of each answer for one multiple-choice question</li>
+                  <li>Average (or median) of one numeric question</li>
+                </ul>
+              </li>
+              <li>Save with the naming convention above.</li>
+            </ol>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Homework:</strong> Complete the spreadsheet exercise. Bring your file to Week 23 (or share if using Google Sheets). <em>Due Week 23.</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           17. WEEK 23: MESSY DATA
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 23 — Spotting &amp; Fixing Messy Data</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Definitions</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Plain-English</th><th>Example</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Missing data</strong></td><td>Blank cell where answer expected</td><td>Student skipped Q3</td></tr>
+                <tr><td><strong>Duplicate</strong></td><td>Same response recorded twice</td><td>Two identical rows for one student</td></tr>
+                <tr><td><strong>Outlier</strong></td><td>Far outside the normal range</td><td>"100 hours of sleep"</td></tr>
+                <tr><td><strong>Typo / entry error</strong></td><td>Mistake made while typing</td><td>"5" instead of "15"</td></tr>
+                <tr><td><strong>Inconsistent formatting</strong></td><td>Same thing written differently</td><td>"Grade 9", "9th", "9", "Year 9"</td></tr>
+                <tr><td><strong>Data cleaning</strong></td><td>Finding and fixing errors</td><td>Correct typos, remove duplicates, fill blanks</td></tr>
+                <tr><td><strong>Data dictionary</strong></td><td>Document of variable meanings</td><td>Q3_Sleep = hrs of sleep; 0–24 integer</td></tr>
+                <tr><td><strong>Audit trail</strong></td><td>Written record of edits</td><td>Log: removed 2 duplicates, corrected 1 typo</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🕵️ Common Messy Data Problems</h3>
+            <table>
+              <thead><tr><th>Problem</th><th>Example</th><th>How to Fix</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Blank cell</strong></td><td>Age column left empty</td><td>Leave blank, fill average, or exclude that analysis</td></tr>
+                <tr><td><strong>Typo</strong></td><td>"7 th" with a space</td><td>Correct to 7 and note change</td></tr>
+                <tr><td><strong>Out of range</strong></td><td>"25 hours of sleep"</td><td>Check original; blank or correct if obvious</td></tr>
+                <tr><td><strong>Duplicate row</strong></td><td>Two identical responses</td><td>Remove one; keep first submitted</td></tr>
+                <tr><td><strong>Same concept, different words</strong></td><td>"10th", "Grade 10", "Year 10"</td><td>Choose one format and standardize all</td></tr>
+                <tr><td><strong>Extra spaces</strong></td><td>" 6 " instead of "6"</td><td>Trim or retype</td></tr>
+                <tr><td><strong>Number stored as text</strong></td><td>Aligned left instead of right</td><td>Convert to number format</td></tr>
+                <tr><td><strong>Missing header</strong></td><td>Column has no name</td><td>Add a clear, simple header</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           18. WEEK 23 ACTIVITY + HOMEWORK
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>✏️ Week 23 — Data Detective Lab &amp; Clean Your Dataset</h2>
+        <div class="two-col">
+          <div>
+            <h3>🕵️ Mini Activity — Data Detective Lab (20–25 min)</h3>
+            <p><strong>Preparation:</strong> Shared messy spreadsheet with 20–30 intentionally flawed rows (duplicates, typos, blanks, inconsistent formatting, one outlier).</p>
+            <ol>
+              <li>Hand out one dataset per pair.</li>
+              <li>In <strong>10 minutes</strong>, highlight every problem:
+                <ul>
+                  <li>Blank cell</li>
+                  <li>Typo or out-of-range value</li>
+                  <li>Duplicate row</li>
+                  <li>Inconsistent formatting</li>
+                  <li>Outlier</li>
+                </ul>
+              </li>
+              <li>Decide for each: <strong>keep, fix, or remove</strong> — write one sentence explaining why.</li>
+              <li>Pairs compare lists. Did they find the same problems?</li>
+              <li>Review the clean version together as a class.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>🧹 Guided Exercise — Data Cleaning Log</h3>
+            <pre style="background:#f9fafb; padding:.6em .9em; border-radius:8px; font-size:.78em; overflow:auto;">DATA CLEANING LOG
+=================
+
+Original file: ____________________
+Date cleaned: _____________________
+
+PROBLEMS FOUND:
+1. ____________ (Row __): Type | Action:
+2. ____________ (Row __): Type | Action:
+3. ____________ (Row __): Type | Action:
+
+CHANGES SUMMARY:
+- Rows removed: _____
+- Values corrected: _____
+- Blanks left or filled: _____
+
+DECISIONS I MADE:
+(Example: "I left the blank age cell because
+ missing one value won't change the average.")
+_______________________________________________
+_______________________________________________</pre>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Homework:</strong> Apply the cleaning log to your own survey dataset. Produce a clean spreadsheet + completed log. <em>Due Week 24.</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           19. WEEK 24: WRAP-UP & DOCUMENTATION
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📘 Week 24 — Month 6 Wrap-Up: Documentation &amp; Reflection</h2>
+        <div class="two-col">
+          <div>
+            <h3>🎉 Teaching Tips</h3>
+            <ul>
+              <li><strong>Documentation = reproducibility.</strong> "If your data cleaning log is good, I could follow it and get the same clean table."</li>
+              <li><strong>Celebrate the process.</strong> Acknowledge reading articles, coding themes, surveying, and cleaning real data.</li>
+              <li><strong>Connect forward.</strong> This clean table starts your final project. Months 3–6 come together in Month 11.</li>
+            </ul>
+            <h3>🗣️ Data-in-30-Seconds (10 min)</h3>
+            <p>Each student explains their dataset to a partner:</p>
+            <ul>
+              <li>What did they survey?</li>
+              <li>How many responses do they have?</li>
+              <li>Most interesting finding?</li>
+              <li>Hardest part of cleaning?</li>
+            </ul>
+          </div>
+          <div>
+            <h3>📦 Month 6 Final Assignment</h3>
+            <p><strong>Part A: Clean Dataset</strong></p>
+            <ul class="checklist">
+              <li>One header row with clear variable names</li>
+              <li>One response per row</li>
+              <li>No obvious duplicates, typos, or formatting issues</li>
+              <li>At least one summary formula used</li>
+            </ul>
+            <p><strong>Part B: Data Cleaning Log</strong></p>
+            <ul class="checklist">
+              <li>At least 3 problems documented</li>
+              <li>One-paragraph explanation of judgment calls</li>
+            </ul>
+            <p><strong>Part C: One-Page Results Summary</strong></p>
+            <pre style="background:#f9fafb; padding:.6em .9em; border-radius:8px; font-size:.78em; overflow:auto;">RESULTS SUMMARY: [Your Topic]
+=============================
+
+SURVEY QUESTION:
+What did I want to find out?
+
+SAMPLE:
+How many respondents? ___________
+
+KEY FINDINGS (use at least 2 numbers / percentages):
+- __________: ___% of respondents (n = ___)
+- __________: ___% of respondents (n = ___)
+
+CHART DESCRIPTION:
+I created a [bar / pie / line] chart showing ____.
+The most striking result was ____.
+
+CLEANING NOTE:
+One important change I made was ____ because ____.</pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           20. MONTH 6 ASSESSMENT
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📊 Month 6 — Assessment &amp; Grading Guidance</h2>
+        <div class="two-col">
+          <div>
+            <h3>🛠️ Formative Tools (Weeks 21–24)</h3>
+            <table>
+              <thead><tr><th>Tool</th><th>Purpose</th></tr></thead>
+              <tbody>
+                <tr><td>Chart makeover studio</td><td>Understand chart purpose &amp; design</td></tr>
+                <tr><td>Spreadsheet bootcamp</td><td>Spreadsheet literacy &amp; formula basics</td></tr>
+                <tr><td>Data detective lab</td><td>Spot common data quality issues</td></tr>
+                <tr><td>Peer data check</td><td>Swap cleaning logs and verify decisions</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>📦 Summative Grades (end of Months 5–6)</h3>
+            <table>
+              <thead><tr><th>Assignment</th><th>Weight</th></tr></thead>
+              <tbody>
+                <tr><td>5-Question Survey</td><td><span class="badge badge-blue">20%</span></td></tr>
+                <tr><td>Experiment Plan</td><td><span class="badge badge-blue">15%</span></td></tr>
+                <tr><td>One-Page Statistical Summary</td><td><span class="badge badge-green">25%</span></td></tr>
+                <tr><td>Clean Dataset Spreadsheet</td><td><span class="badge badge-blue">20%</span></td></tr>
+                <tr><td>Data Cleaning Log</td><td><span class="badge badge-yellow">15%</span></td></tr>
+                <tr><td>Charts (created)</td><td><span class="badge badge-yellow">5%</span></td></tr>
+              </tbody>
+            </table>
+            <div class="callout-green" style="margin-top:.4em;">
+              <strong>Tip:</strong> Spot-check calculations for accuracy; reward clear labels and honest interpretations.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           21. TEACHING TIPS SUMMARY
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>💡 Teaching Tips: Months 5–6 Summary</h2>
+        <div class="two-col">
+          <div>
+            <ol>
+              <li><strong>Embrace the math anxiety.</strong> The numbers are just counting. You learned to count a long time ago.</li>
+              <li><strong>Use hands-on, physical data.</strong> Collect data about each other (with consent).</li>
+              <li><strong>Show the dirty truth.</strong> Walk through real messy data together. It normalizes cleaning.</li>
+              <li><strong>Model chart failures.</strong> Show excellent vs. misleading versions and discuss the difference.</li>
+              <li><strong>Connect spreadsheets to real life.</strong> Every job uses spreadsheets — frame it as skills people hire for.</li>
+            </ol>
+          </div>
+          <div>
+            <ol start="6">
+              <li><strong>Pair programming for spreadsheets.</strong> One drives, one navigates. They switch roles.</li>
+              <li><strong>Celebrate the 6-month mark.</strong> Acknowledge the journey from abstract scan to clean dataset.</li>
+              <li><strong>Keep ethics in play.</strong> Even quantitative research needs <strong>consent, anonymity, and honest reporting</strong>. Numbers represent people.</li>
+            </ol>
+            <div class="callout" style="margin-top:.5em;">
+              <strong>Reminder for students:</strong> If your data cleaning log is good, someone else could reproduce your clean table exactly.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           22. QUICK-REFERENCE HANDOUT
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📦 Quick-Reference Handout — "I Forgot the Terms…"</h2>
+        <div class="two-col">
+          <div>
+            <h3>📐 Percentages &amp; Averages</h3>
+            <p><strong>Percentages:</strong></p>
+            <ul>
+              <li>(Part ÷ Whole) × 100 = Percentage</li>
+              <li>Always label what the percentage refers to!</li>
+            </ul>
+            <p><strong>Averages:</strong></p>
+            <ul>
+              <li><strong>Mean:</strong> Add everything, divide by how many</li>
+              <li><strong>Median:</strong> Middle value when sorted</li>
+              <li><strong>Mode:</strong> Most common value</li>
+            </ul>
+          </div>
+          <div>
+            <h3>🖼️ Chart Rules</h3>
+            <ol>
+              <li>Title it</li>
+              <li>Label every axis</li>
+              <li>Use a legend if more than one data series</li>
+              <li>Right chart: compare = <strong>bar</strong>, parts-of-whole = <strong>pie</strong>, change-over-time = <strong>line</strong></li>
+            </ol>
+            <h3 style="margin-top:.5em;">🔧 Spreadsheet Golden Rules</h3>
+            <ol>
+              <li>Row 1 = headers only</li>
+              <li>One response per row</li>
+              <li>One variable per column</li>
+              <li>No math in raw data</li>
+              <li>Save often with a clear name</li>
+            </ol>
+          </div>
+        </div>
+        <div class="callout-green" style="margin-top:.6em; font-size:.88em;">
+          <strong>🧹 Cleaning Checklist:</strong>
+          <ul class="checklist">
+            <li>No duplicate rows</li>
+            <li>No obvious typos</li>
+            <li>No inconsistent text formatting</li>
+            <li>No unexplained outliers</li>
+            <li>Every blank cell has a reason</li>
+          </ul>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           23. END-OF-MILESTONE REFLECTION
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>🔄 End-of-Milestone Reflection</h2>
+        <p>Answer honestly — this is <strong>for you, not for a grade</strong>:</p>
+        <div class="two-col">
+          <div>
+            <ol>
+              <li>When you first looked at a table of raw numbers, what was your first reaction? Has that changed?</li>
+              <li>Think about a time you realized one of your survey questions was unclear. How did you fix it?</li>
+              <li>What is the difference between a mean and a median in your own words? Can you think of a real-life example where the median is more useful?</li>
+            </ol>
+          </div>
+          <div>
+            <ol start="4">
+              <li>When you cleaned your dataset, what was the most surprising thing you found?</li>
+              <li>Have you ever seen a chart that misled you? What made it misleading?</li>
+              <li>Who is one person who helped you this month — a peer, teacher, family member?</li>
+              <li>What is one research skill you want to practice more before Month 11?</li>
+            </ol>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           24. SUGGESTED RESOURCES
+      ══════════════════════════════════════════ -->
+      <section>
+        <h2>📚 Appendix: Suggested Resources</h2>
+        <div class="two-col">
+          <div>
+            <h3>Tools</h3>
+            <ul>
+              <li><strong>Google Sheets / Microsoft Excel</strong> — free spreadsheet &amp; chart tools</li>
+              <li><strong>SurveyMonkey / Google Forms</strong> — quick survey builders</li>
+              <li><strong>Datawrapper</strong> (datawrapper.de) — clean, print-ready charts</li>
+              <li><strong>Canva</strong> — fun chart templates</li>
+              <li><strong>Khan Academy</strong> — mean/median/mode &amp; chart lessons</li>
+              <li><strong>Pew Research Center</strong> — real-world charts to critique</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Data Sources &amp; Misc</h3>
+            <ul>
+              <li><strong>"Misleading Graphs"</strong> video series (YouTube)</li>
+              <li><strong>U.S. Census Bureau</strong> (data.census.gov)</li>
+              <li><strong>Our World in Data</strong></li>
+              <li><strong>Kaggle "beginner" datasets</strong></li>
+              <li><strong>Data Cleaning cheat sheets</strong> — search for "student-friendly PDFs"</li>
+            </ul>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Teacher bonus:</strong> Challenge students to find a misleading chart online and rewrite its caption honestly.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ══════════════════════════════════════════
+           25. FINAL THANK YOU / NEXT STEPS
+      ══════════════════════════════════════════ -->
+      <section class="center">
+        <h1 style="color:#374151;">🚀 Months 5–6 Complete</h1>
+        <h2 style="border:none;">You’ve built the backbone of every research project.</h2>
+        <p style="font-size:1em; color:#6b7280;">
+          Survey + Experiment &nbsp;•&nbsp; Stats &nbsp;•&nbsp; Charts &nbsp;•&nbsp; Spreadsheets &nbsp;•&nbsp; Clean Data
+        </p>
+        <div class="callout" style="display:inline-block; margin-top:.5em; text-align:left; font-size:.92em;">
+          <strong>Next:</strong> Month 7 picks up data visualization, advanced organizing, and gets students comfortable telling stories with numbers — all leading straight into the final proposal in Month 11.
+        </div>
+        <p style="margin-top:.7em; font-size:.9em; color:#6b7280;"><em>Document created: 2026-06-04 | Course Phase: Months 5–6 of 12</em></p>
+      </section>
+
+    </div><!-- /.slides -->
+  </div><!-- /.reveal -->
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      center: false,
+      transition: 'slide',
+      transitionSpeed: 'default',
+      backgroundTransition: 'fade',
+      plugins: [ RevealHighlight ]
+    });
+  </script>
+</body>
+</html>

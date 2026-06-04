@@ -1,0 +1,577 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Months 9–10: AI in Research & Case Study Analysis</title>
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.css" />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/theme/white.css" id="theme" />
+  <style>
+    :root {
+      --purple: #7c3aed;
+      --purple-light: #a78bfa;
+      --blue: #2563eb;
+      --blue-light: #60a5fa;
+      --bg: #ffffff;
+      --ink: #0f172a;
+      --muted: #475569;
+      --line: #e2e8f0;
+    }
+
+    .reveal {
+      font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--ink);
+    }
+
+    .reveal h1,
+    .reveal h2,
+    .reveal h3 {
+      color: var(--purple);
+      text-transform: none;
+      letter-spacing: -0.02em;
+    }
+
+    .reveal h1 {
+      font-size: 2.6em;
+    }
+
+    .reveal h2 {
+      font-size: 1.8em;
+      border-bottom: 3px solid var(--purple-light);
+      padding-bottom: 0.3em;
+      margin-bottom: 0.6em;
+    }
+
+    .reveal p,
+    .reveal li {
+      font-size: 0.55em;
+      line-height: 1.6;
+      color: var(--ink);
+    }
+
+    .reveal ul {
+      display: block;
+      padding-left: 1.5em;
+    }
+
+    .reveal ul li {
+      margin-bottom: 0.4em;
+    }
+
+    .reveal strong {
+      color: var(--purple);
+    }
+
+    .reveal blockquote {
+      border-left: 5px solid var(--blue);
+      background: #f8fafc;
+      padding: 0.6em 1em;
+      box-shadow: none;
+      color: var(--muted);
+      font-style: normal;
+    }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 2em;
+      text-align: left;
+    }
+
+    .card {
+      background: linear-gradient(135deg, #f5f3ff 0%, #eff6ff 100%);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 1.2em;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.05);
+    }
+
+    .card .label {
+      display: inline-block;
+      font-size: 0.65em;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 0.2em 0.6em;
+      border-radius: 999px;
+      margin-bottom: 0.5em;
+    }
+
+    .label-purple {
+      background: #ede9fe;
+      color: var(--purple);
+    }
+
+    .label-blue {
+      background: #dbeafe;
+      color: var(--blue);
+    }
+
+    .label-mint {
+      background: #d1fae5;
+      color: #065f46;
+    }
+
+    .pill-row {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.5em;
+      justify-content: center;
+      margin-top: 0.8em;
+    }
+
+    .pill {
+      border: 1px solid var(--line);
+      background: #ffffff;
+      padding: 0.35em 0.9em;
+      border-radius: 999px;
+      font-size: 0.55em;
+      color: var(--muted);
+      box-shadow: 0 1px 2px rgba(0,0,0,0.03);
+    }
+
+    .hero {
+      text-align: center;
+    }
+
+    .hero .icon {
+      font-size: 4em;
+      margin-bottom: 0.2em;
+    }
+
+    .hero h1 {
+      font-size: 2.4em;
+      margin-bottom: 0.1em;
+    }
+
+    .hero .subtitle {
+      font-size: 0.9em;
+      color: var(--muted);
+      letter-spacing: 0.04em;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      font-size: 0.5em;
+      margin-top: 0.8em;
+    }
+
+    th, td {
+      border: 1px solid var(--line);
+      padding: 0.5em 0.7em;
+      text-align: left;
+    }
+
+    th {
+      background: #f8fafc;
+      color: var(--purple);
+      font-weight: 700;
+      text-transform: none;
+      letter-spacing: 0;
+    }
+
+    tr:nth-child(even) {
+      background: #fcfcfd;
+    }
+
+    .slide-footer {
+      position: absolute;
+      bottom: 0.4em;
+      left: 1em;
+      font-size: 0.35em;
+      color: var(--muted);
+      opacity: 0.7;
+    }
+
+    .reveal .slides section .fragment {
+      transition: all 0.3s ease;
+    }
+
+    .big-list li {
+      font-size: 0.7em;
+      margin-bottom: 0.5em;
+    }
+  </style>
+</head>
+<body>
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- Title -->
+      <section class="hero">
+        <div class="icon">🔬</div>
+        <h1>Months 9–10</h1>
+        <p class="subtitle">AI in Research & Case Study Analysis</p>
+        <div class="pill-row" style="margin-top:2em;">
+          <span class="pill">Weeks 33–40</span>
+          <span class="pill">No prior AI experience needed</span>
+          <span class="pill">Hands-on & discussion-based</span>
+        </div>
+      </section>
+
+      <!-- What You'll Learn -->
+      <section>
+        <h2>🎯 What You'll Learn</h2>
+        <div class="two-col">
+          <div class="card">
+            <div class="label label-purple">Month 9 · AI Literacy</div>
+            <ul>
+              <li>What AI is — in plain language</li>
+              <li>Strengths <em>and</em> real limits</li>
+              <li>How bias sneaks into outputs</li>
+              <li>Ethical rules for research</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="label label-blue">Month 10 · Case Studies</div>
+            <ul>
+              <li>How to read any research report</li>
+              <li>Spotting methods & findings</li>
+              <li>Qualitative vs. quantitative</li>
+              <li>Writing a thoughtful critique</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Course Map -->
+      <section>
+        <h2>🗺️ Weeks at a Glance</h2>
+        <table>
+          <thead>
+            <tr><th>Week</th><th>Focus</th><th>Key Activity</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>33</td><td>What Is AI?</td><td>AI tool exploration lab</td></tr>
+            <tr><td>34</td><td>Strengths & Limits</td><td>AI vs. human summaries</td></tr>
+            <tr><td>35</td><td>Bias in AI</td><td>Bias detective activity</td></tr>
+            <tr><td>36</td><td>Ethics & Mid-Point Review</td><td>Reflection journal + pledge</td></tr>
+            <tr><td>37</td><td>Reading Research Reports</td><td>Report deconstruction lab</td></tr>
+            <tr><td>38</td><td>Methods & Findings</td><td>Method-matching exercise</td></tr>
+            <tr><td>39</td><td>Group Critique</td><td>Structured critique circle</td></tr>
+            <tr><td>40</td><td>Wrap-Up</td><td>Final critique due</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Week 33 -->
+      <section>
+        <h2>🧠 Week 33: What Is AI?</h2>
+        <div class="card">
+          <p><strong>The big idea:</strong> AI is not magic — it is pattern matching. Think of it as a very fast, very well-read parrot. It has read millions of sentences and can guess what comes next, but it does not truly understand meaning the way you do.</p>
+        </div>
+        <ul>
+          <li><strong>Prompt</strong> = the instruction you give AI</li>
+          <li><strong>Output</strong> = what the AI gives back</li>
+          <li><strong>Hallucination</strong> = when AI makes up facts that do not exist</li>
+          <li><strong>Human-in-the-loop</strong> = a person checks, guides, and corrects</li>
+        </ul>
+      </section>
+
+      <!-- Week 33 activity -->
+      <section>
+        <h2>🧪 Activity: AI Tool Exploration Lab</h2>
+        <p>Work in pairs. Give AI the same simple prompt and compare outputs.</p>
+        <div style="margin-top:1em;">
+          <p><strong>Sample prompts:</strong></p>
+          <ul>
+            <li>"Explain why the sky is blue in two sentences."</li>
+            <li>"Summarize the plot of Cinderella."</li>
+            <li>"List three reasons people should exercise."</li>
+          </ul>
+        </div>
+        <blockquote>
+          One thing the AI got right: ______<br>
+          One thing that seemed off: ______
+        </blockquote>
+      </section>
+
+      <!-- Week 34 -->
+      <section>
+        <h2>⚖️ Week 34: Strengths & Limits</h2>
+        <p>AI is a tool — like a calculator — not a replacement for your thinking.</p>
+        <table>
+          <thead>
+            <tr><th>Task</th><th>AI Strength</th><th>AI Limit</th></tr>
+          </thead>
+          <tbody>
+            <tr><td>Summarizing</td><td>Very fast</td><td>May miss nuance</td></tr>
+            <tr><td>Brainstorming</td><td>Many options quickly</td><td>May be generic</td></tr>
+            <tr><td>Grammar check</td><td>Catches errors fast</td><td>May change meaning</td></tr>
+            <tr><td>Factual Q&A</td><td>Often correct</td><td>Can hallucinate</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Week 34 activity -->
+      <section>
+        <h2>✏️ Activity: AI vs. Human</h2>
+        <ol>
+          <li>Use AI to draft 2 sentences about your research topic.</li>
+          <li>Write your own 2 sentences on the same topic.</li>
+          <li>Compare: Which was faster? Which sounds more like <em>you</em>? Which is more accurate?</li>
+        </ol>
+        <div class="card" style="margin-top:1em;">
+          <p><strong>Rule of thumb:</strong> AI is okay for brainstorming or first drafts. You must always write final conclusions and personal reflections yourself.</p>
+        </div>
+      </section>
+
+      <!-- Week 35 -->
+      <section>
+        <h2>🔍 Week 35: Bias in AI Outputs</h2>
+        <p>AI learns from the internet — and the internet has all the biases of the people who wrote it.</p>
+        <ul>
+          <li><strong>Gender bias:</strong> "He" for doctors, "she" for nurses</li>
+          <li><strong>Cultural bias:</strong> Examples from only one country</li>
+          <li><strong>Source bias:</strong> Summarizing one-sided sources as balanced fact</li>
+          <li><strong>Popularity bias:</strong> Famous ≠ best</li>
+        </ul>
+      </section>
+
+      <!-- Week 35 activity -->
+      <section>
+        <h2>🕵️ Activity: Bias Detective</h2>
+        <p>You are the detective. Find every clue of bias in an AI-generated paragraph.</p>
+        <div class="card">
+          <p><em>"A good researcher always follows the scientific method. Most great scientists are men who work in labs..."</em></p>
+        </div>
+        <ul>
+          <li>What type of bias is this?</li>
+          <li>Who might be left out?</li>
+          <li>How would you rewrite it to be fairer?</li>
+        </ul>
+      </section>
+
+      <!-- Week 36 -->
+      <section>
+        <h2>🤝 Week 36: Ethical Use & Review</h2>
+        <p>Ethics is about choices, not just rules.</p>
+        <div class="two-col">
+          <div class="card">
+            <div class="label label-purple">Classroom Promise</div>
+            <ul>
+              <li>Tell the truth about using AI</li>
+              <li>Never invent fake data or sources</li>
+              <li>Check for bias and errors</li>
+              <li>Write your own conclusions</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="label label-blue">Reflection Journal</div>
+            <ul>
+              <li>What did I learn about AI?</li>
+              <li>When should I use it?</li>
+              <li>When should I avoid it?</li>
+              <li>What rule will I follow?</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Week 37 -->
+      <section>
+        <h2>📄 Week 37: Reading Research Reports</h2>
+        <p>A research report tells a story:</p>
+        <blockquote>
+          "I wondered X, so I did Y, and here is what I found."
+        </blockquote>
+        <ul>
+          <li><strong>Title</strong> → what is this about?</li>
+          <li><strong>Abstract</strong> → quick summary</li>
+          <li><strong>Methods</strong> → how was it done?</li>
+          <li><strong>Results</strong> → what did the data show?</li>
+          <li><strong>Conclusion</strong> → what does it all mean?</li>
+        </ul>
+      </section>
+
+      <!-- Week 37 activity -->
+      <section>
+        <h2>✏️ Activity: Report Deconstruction</h2>
+        <p>Read a short report with colored pencils:</p>
+        <div class="pill-row">
+          <span class="pill" style="border-color:#facc15;background:#fefce8;">Yellow = Question</span>
+          <span class="pill" style="border-color:#60a5fa;background:#eff6ff;">Blue = Method</span>
+          <span class="pill" style="border-color:#4ade80;background:#f0fdf4;">Green = Finding</span>
+          <span class="pill" style="border-color:#f472b6;background:#fdf2f8;">Pink = Conclusion</span>
+        </div>
+        <p style="margin-top:1em;">Then fill in the Report Map — one page that captures the whole study.</p>
+      </section>
+
+      <!-- Week 38 -->
+      <section>
+        <h2>🔬 Week 38: Methods & Findings</h2>
+        <table>
+          <thead>
+            <tr><th></th><th>Quantitative</th><th>Qualitative</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>Data</strong></td><td>Numbers, percentages</td><td>Words, quotes, stories</td></tr>
+            <tr><td><strong>How</strong></td><td>Surveys, experiments</td><td>Interviews, observations</td></tr>
+            <tr><td><strong>Size</strong></td><td>Usually 30–100+</td><td>Usually 5–30</td></tr>
+            <tr><td><strong>Shown as</strong></td><td>Charts, averages</td><td>Themes, narratives</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- Week 38 activity -->
+      <section>
+        <h2>🧩 Activity: Method Detective</h2>
+        <p>Read each study description. Label it <strong>Q</strong> (quantitative) or <strong>QL</strong> (qualitative).</p>
+        <ul>
+          <li>"Researchers surveyed 200 teenagers..."</li>
+          <li>"A researcher interviewed 12 teenagers..."</li>
+          <li>"Scientists tested 50 plants..."</li>
+          <li>"A teacher observed her classroom..."</li>
+        </ul>
+        <div class="card" style="margin-top:1em;">
+          <p><strong>Clue:</strong> Numbers, charts, big samples = quantitative. Quotes, stories, themes = qualitative.</p>
+        </div>
+      </section>
+
+      <!-- Week 39 -->
+      <section>
+        <h2>💬 Week 39: Group Discussion & Critique</h2>
+        <p>"Critique" means thoughtful evaluation — not criticism.</p>
+        <div class="two-col">
+          <div class="card">
+            <div class="label label-purple">The Sandwich</div>
+            <p>Positive → Suggestion → Positive</p>
+          </div>
+          <div class="card">
+            <div class="label label-blue">Group Roles</div>
+            <p>Summarizer · Questioner · Connector · Scribe</p>
+          </div>
+        </div>
+        <ul style="margin-top:1em;">
+          <li>One strength + one weakness per study</li>
+          <li>Use "I see it differently because..."</li>
+          <li>Cite evidence from the report</li>
+        </ul>
+      </section>
+
+      <!-- Week 39 activity -->
+      <section>
+        <h2>🗣️ Activity: Structured Critique Circle</h2>
+        <ol>
+          <li><strong>Summarizer:</strong> Restate question, method, finding (2 min)</li>
+          <li><strong>Questioner:</strong> Ask 2–3 critical questions</li>
+          <li><strong>Connector:</strong> Link to another study or experience</li>
+          <li><strong>Scribe:</strong> Write down strengths & weaknesses</li>
+        </ol>
+        <blockquote>
+          Sentence stems: "One strength is..." · "I wonder if..." · "One thing that could improve is..."
+        </blockquote>
+      </section>
+
+      <!-- Week 40 -->
+      <section>
+        <h2>🎓 Week 40: Wrap-Up & Final Critique</h2>
+        <p>The skills you built apply far beyond this course.</p>
+        <div class="two-col">
+          <div class="card">
+            <div class="label label-purple">Final Assignment</div>
+            <ul>
+              <li>1–2 page critique write-up</li>
+              <li>Methods comparison chart</li>
+              <li>AI & case studies reflection</li>
+            </ul>
+          </div>
+          <div class="card">
+            <div class="label label-blue">Reflection</div>
+            <ul>
+              <li>How has your reading changed?</li>
+              <li>When is AI helpful vs. risky?</li>
+              <li>What are you proud of?</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Assessment -->
+      <section>
+        <h2>📊 Assessment at a Glance</h2>
+        <ul>
+          <li><strong>AI Strengths & Limits Report</strong> — 20%</li>
+          <li><strong>AI Bias & Ethics Reflection</strong> — 20%</li>
+          <li><strong>Case Study Report Map</strong> — 15%</li>
+          <li><strong>Group Critique Participation</strong> — 15%</li>
+          <li><strong>Final Critique Write-Up</strong> — 25%</li>
+          <li><strong>Methods Comparison Chart</strong> — 5%</li>
+        </ul>
+      </section>
+
+      <!-- Crash Sheet -->
+      <section>
+        <h2>🗂️ Crash Sheet: "I Forgot the Terms..."</h2>
+        <div class="two-col">
+          <div>
+            <p><strong>AI Basics</strong></p>
+            <ul>
+              <li>Prompt → instruction to AI</li>
+              <li>Hallucination → fake facts</li>
+              <li>Bias → unfair skew</li>
+              <li>Algorithmic bias → built into system</li>
+            </ul>
+            <p style="margin-top:0.8em;"><strong>Ethics Rules</strong></p>
+            <ul>
+              <li>Tell the truth about AI use</li>
+              <li>No fake data or sources</li>
+              <li>Check for bias & errors</li>
+              <li>Give credit to real authors</li>
+            </ul>
+          </div>
+          <div>
+            <p><strong>Report Parts</strong></p>
+            <ul>
+              <li>Methods = how it was done</li>
+              <li>Results = what data showed</li>
+              <li>Limitations = what is unsure</li>
+            </ul>
+            <p style="margin-top:0.8em;"><strong>Methods</strong></p>
+            <ul>
+              <li>Quantitative = numbers</li>
+              <li>Qualitative = words/themes</li>
+              <li>Mixed = both</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- End -->
+      <section class="hero">
+        <div class="icon">🚀</div>
+        <h1>You've Got This!</h1>
+        <p class="subtitle">Critical thinking + ethical AI = stronger research, every time.</p>
+        <div class="pill-row" style="margin-top:2em;">
+          <span class="pill">AI is a tool — you are the researcher</span>
+          <span class="pill">Question everything</span>
+          <span class="pill">Be honest, be fair, be curious</span>
+        </div>
+      </section>
+
+    </div>
+  </div>
+
+  <script src="https://cdn.jsdelivr.net/npm/reveal.js@4.6.0/dist/reveal.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      center: true,
+      transition: "slide",
+      transitionSpeed: "default",
+      backgroundTransition: "fade",
+      width: "1100",
+      height: "700",
+      margin: 0.04,
+      minScale: 0.2,
+      maxScale: 2.0,
+      keyboard: true,
+      overview: true,
+      touch: true,
+      progress: true,
+      slideNumber: true,
+    });
+  </script>
+</body>
+</html>

@@ -1,0 +1,938 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
+  <title>Months 3–4: Reading Research & Qualitative Methods — Presentation</title>
+
+  <!-- Reveal.js 5.x -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/theme/white.min.css" id="theme" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/highlight/monokai.min.css" />
+
+  <style>
+    /* ── Base tweaks ── */
+    .reveal { font-family: "Segoe UI", system-ui, -apple-system, sans-serif; }
+    .reveal h1, .reveal h2, .reveal h3 { font-weight: 700; letter-spacing: -0.02em; }
+    .reveal h1 { font-size: 2.4em; }
+    .reveal h2 { font-size: 1.7em; color: #1a56db; border-bottom: 3px solid #1a56db; padding-bottom: .25em; }
+    .reveal h3 { font-size: 1.1em; color: #374151; }
+
+    /* ── Slide layout helpers ── */
+    .reveal .slides section { text-align: left; }
+    .reveal .slides section.title,
+    .reveal .slides section.center { text-align: center; }
+
+    .badge {
+      display: inline-block;
+      padding: .2em .75em;
+      border-radius: 999px;
+      font-size: .72em;
+      font-weight: 700;
+      letter-spacing: .05em;
+      text-transform: uppercase;
+      margin-right: .3em;
+    }
+    .badge-blue   { background: #dbeafe; color: #1e40af; }
+    .badge-yellow { background: #fef3c7; color: #92400e; }
+    .badge-green  { background: #d1fae5; color: #065f46; }
+    .badge-purple { background: #ede9fe; color: #5b21b6; }
+    .badge-red    { background: #fee2e2; color: #991b1b; }
+
+    .two-col {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 1.2em;
+      align-items: start;
+    }
+    @media (max-width: 900px) {
+      .two-col { grid-template-columns: 1fr; }
+    }
+
+    table { border-collapse: collapse; width: 100%; font-size: .8em; margin: .35em 0; }
+    th { background: #1a56db; color: #fff; padding: .45em .7em; text-align: left; }
+    td { padding: .4em .7em; border-bottom: 1px solid #e5e7eb; }
+    tr:nth-child(even) td { background: #f9fafb; }
+
+    .checklist { list-style: none; padding: 0; }
+    .checklist li { padding: .15em 0; }
+    .checklist li::before { content: "✅ "; }
+
+    .callout {
+      border-left: 5px solid #1a56db;
+      background: #eff6ff;
+      padding: .65em .9em;
+      border-radius: 0 8px 8px 0;
+      font-size: .88em;
+      margin-top: .4em;
+    }
+    .callout-yellow {
+      border-left-color: #f59e0b;
+      background: #fffbeb;
+    }
+    .callout-green {
+      border-left-color: #10b981;
+      background: #ecfdf5;
+    }
+    .callout-red {
+      border-left-color: #ef4444;
+      background: #fef2f2;
+    }
+
+    .reveal .progress span { background: #1a56db; }
+    .reveal .controls button { color: #1a56db; }
+  </style>
+</head>
+<body>
+
+  <div class="reveal">
+    <div class="slides">
+
+      <!-- 1. TITLE SLIDE -->
+      <section class="title center">
+        <h1>🧩 Months 3–4</h1>
+        <h2 style="border:none; color:#374151;">Reading Research & Qualitative Methods</h2>
+        <p style="font-size:1em; color:#6b7280;">
+          <span class="badge badge-blue">Weeks 9–16</span>
+          <span class="badge badge-yellow">Beginner Friendly</span>
+          <span class="badge badge-green">No Prior Experience Needed</span>
+        </p>
+        <p style="margin-top:.8em; font-size:.95em;">
+          <strong>Course Span:</strong> Weeks 9–16 &nbsp;|&nbsp; <strong>Audience:</strong> Absolute beginners<br>
+          <em>Read research like a pro, then explore the human side of research — interviews, observation, and coding.</em>
+        </p>
+      </section>
+
+      <!-- 2. LEARNING OBJECTIVES -->
+      <section>
+        <h2>🎯 Learning Objectives</h2>
+        <p>By the end of Weeks 9–16, you will be able to…</p>
+        <ul>
+          <li>Read a journal <strong>abstract</strong> and decide in 60 seconds whether an article is worth your time</li>
+          <li><strong>Extract</strong> key ideas, findings, and methods from a full research article</li>
+          <li><strong>Paraphrase</strong> source material without plagiarizing</li>
+          <li>Distinguish between <strong>direct quotes, paraphrasing, and summarizing</strong></li>
+          <li>Write a clean, accurate <strong>one-page article summary</strong></li>
+          <li><strong>Plan and conduct</strong> a structured interview with a willing participant</li>
+          <li>Take useful <strong>field notes</strong> during an observation</li>
+          <li><strong>Code</strong> qualitative data by grouping responses into themes</li>
+          <li>Write up short <strong>qualitative results</strong> with supporting evidence</li>
+        </ul>
+      </section>
+
+      <!-- 3. COURSE MAP -->
+      <section>
+        <h2>🗺️ Course Map: Weeks at a Glance</h2>
+        <table>
+          <thead>
+            <tr><th>Week</th><th>Focus</th><th>Key Activity</th></tr>
+          </thead>
+          <tbody>
+            <tr><td><strong>9</strong></td><td>The Art of Reading Abstracts</td><td>Abstract autopsy lab</td></tr>
+            <tr><td><strong>10</strong></td><td>Paraphrasing & Avoiding Plagiarism</td><td>Paraphrase pair-share workshop</td></tr>
+            <tr><td><strong>11</strong></td><td>Writing a Great Article Summary</td><td>Summary sprint with peer review</td></tr>
+            <tr><td><strong>12</strong></td><td>Month 3 Mid-Point Check</td><td>One-page article summary due + mini-evaluation</td></tr>
+            <tr><td><strong>13</strong></td><td>Introduction to Qualitative Methods</td><td>Method Match-Up game</td></tr>
+            <tr><td><strong>14</strong></td><td>Interviewing Skills</td><td>Conduct a practice interview</td></tr>
+            <tr><td><strong>15</strong></td><td>Observation & Field Notes</td><td>Silent observation lab</td></tr>
+            <tr><td><strong>16</strong></td><td>Coding Qualitative Responses</td><td>Theme-sort coding workshop</td></tr>
+          </tbody>
+        </table>
+      </section>
+
+      <!-- 4. MONTH 3 START -->
+      <section class="center">
+        <h1 style="color:#16a34a;">🟢 Month 3</h1>
+        <h2 style="border:none;">Reading Research Effectively</h2>
+        <p>Weeks 9–12 &nbsp;|&nbsp; From “intimidating article” to “I get this now”</p>
+        <div class="callout" style="display:inline-block; margin-top:.5em; text-align:left;">
+          <strong>Key shift:</strong> Last month we <em>found</em> sources. This month we <em>read</em> them — accurately and ethically.
+        </div>
+      </section>
+
+      <!-- 5. WEEK 9: READING ABSTRACTS -->
+      <section>
+        <h2>📘 Week 9 — The Art of Reading Abstracts</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Definitions</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Abstract</strong></td><td>150–250 word summary of the whole study</td></tr>
+                <tr><td><strong>Research article</strong></td><td>Formal written report of a study</td></tr>
+                <tr><td><strong>Findings</strong></td><td>What the researchers actually discovered</td></tr>
+                <tr><td><strong>Methods</strong></td><td>How the study was conducted</td></tr>
+                <tr><td><strong>Implications</strong></td><td>What the researchers think their findings mean</td></tr>
+                <tr><td><strong>Grey literature</strong></td><td>Research outside journals — reports, theses, white papers</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🔍 What’s Inside a Great Abstract?</h3>
+            <p>The abstract answers <strong>4 mini-questions</strong>:</p>
+            <table>
+              <thead><tr><th>Mini-Question</th><th>What You’re Looking For</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Why did they do this?</strong></td><td>The problem or question</td></tr>
+                <tr><td><strong>What did they do?</strong></td><td>The method — who they studied</td></tr>
+                <tr><td><strong>What did they find?</strong></td><td>Key result, often with a number</td></tr>
+                <tr><td><strong>Why does it matter?</strong></td><td>Implication or next step</td></tr>
+              </tbody>
+            </table>
+            <div class="callout" style="margin-top:.5em;">
+              <strong>Teaching tip:</strong> Use the <em>detective brief</em> analogy — the abstract is the case summary before the episode.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 6. WEEK 9 ACTIVITIES + HOMEWORK -->
+      <section>
+        <h2>✏️ Week 9 — Abstract Autopsy & Homework</h2>
+        <div class="two-col">
+          <div>
+            <h3>🔬 Mini Activity — Abstract Autopsy Lab (20 min)</h3>
+            <ol>
+              <li>Hand each pair <strong>one printed abstract</strong> (real, short, age-appropriate).</li>
+              <li>In <strong>5 minutes</strong>, highlight or underline:
+                <ul>
+                  <li>The research question (usually sentence 1–2)</li>
+                  <li>The method (look for “we surveyed…”, “participants were…”)</li>
+                  <li>The main finding (numbers, “significantly”)</li>
+                  <li>The implication (usually the final sentence)</li>
+                </ul>
+              </li>
+              <li>Each pair shares <strong>one interesting sentence</strong> and <strong>one unknown word</strong>.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>📝 Guided Exercise — The 60-Second Abstract Scan</h3>
+            <p>1. Choose any article from your topic area.<br>
+            2. Set a timer for <strong>60 seconds</strong>.<br>
+            3. Read <em>only</em> the abstract.<br>
+            4. Answer without looking back:</p>
+            <ul>
+              <li>What was the study about in <strong>one sentence</strong>?</li>
+              <li>How did they get their data?</li>
+              <li>The single most important finding?</li>
+              <li>Would <em>you</em> read the full article? Why?</li>
+            </ul>
+            <div class="callout-yellow" style="margin-top:.5em;">
+              <strong>Week 9 Homework:</strong> Find two articles related to your topic. Write one sentence justifying why each is (or isn’t) relevant. <em>Due start of Week 10.</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 7. WEEK 10: PARAPHRASING -->
+      <section>
+        <h2>📘 Week 10 — Paraphrasing & Avoiding Plagiarism</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Definitions</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Plagiarism</strong></td><td>Using ideas or words without credit — even by accident</td></tr>
+                <tr><td><strong>Paraphrase</strong></td><td>Restating an idea in your own words & sentence structure, with credit</td></tr>
+                <tr><td><strong>Summary</strong></td><td>Short version hitting only main points</td></tr>
+                <tr><td><strong>Direct quote</strong></td><td>Author’s exact words in quotation marks, with credit</td></tr>
+                <tr><td><strong>Common knowledge</strong></td><td>Facts so widely known they don’t need citation</td></tr>
+                <tr><td><strong>Citation</strong></td><td>Breadcrumb trail back to the source</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>⚖️ Side by Side</h3>
+            <table>
+              <thead><tr><th>Approach</th><th>Length</th><th>Example</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Direct Quote</strong></td><td>As long as original</td><td>“Students who sleep 8+ hours score 12% higher…” (Lee, 2023).</td></tr>
+                <tr><td><strong>Paraphrase</strong></td><td>Similar length</td><td>A 2023 study by Lee found sleeping >8 hrs was linked to better scores.</td></tr>
+                <tr><td><strong>Summary</strong></td><td>1–3 sentences</td><td>Research shows sleep duration impacts academic performance (Lee 2023; Chen 2022; Patel 2024).</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 8. WEEK 10 ACTIVITIES + HOMEWORK -->
+      <section>
+        <h2>✏️ Week 10 — Pair-Share, Paraphrase Ladder & Homework</h2>
+        <div class="two-col">
+          <div>
+            <h3>💬 Mini Activity — Paraphrase Pair-Share (20 min)</h3>
+            <p><strong>Original text on board:</strong></p>
+            <blockquote>
+              “In a 2024 study of 1,200 high school students, researchers found that those who ate breakfast before school were 23% more likely to score in the top quartile on their midterm exams than students who skipped the morning meal.”
+            </blockquote>
+            <ol>
+              <li>Student A paraphrases <em>out loud</em> without looking.</li>
+              <li>Student B writes it down.</li>
+              <li>Compare: same meaning? Different structure?</li>
+              <li>Switch — try a <strong>summary</strong> in one sentence.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>🪜 Guided Exercise — The Paraphrase Ladder</h3>
+            <p><strong>Original:</strong></p>
+            <blockquote>
+              “Adolescents who spend more than three hours per day on social media show significantly higher rates of self-reported anxiety and sleep disturbances” (Rivers & Okonkwo, 2022).
+            </blockquote>
+            <p><strong>Broken (too close):</strong></p>
+            <blockquote>Adolescents who spend more than three hours per day on social media show significantly higher rates of self-reported anxiety and sleep disturbances (Rivers & Okonkwo, 2022).</blockquote>
+            <p><strong>Fix it — the ladder:</strong></p>
+            <ol>
+              <li>Cover the original. Write from memory.</li>
+              <li>Compare — any 4+ word phrases in the same order?</li>
+              <li>Revise with your own wording.</li>
+              <li>Add the citation.</li>
+            </ol>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Homework:</strong> Find a 3–5 sentence passage. Write (1) direct quote, (2) paraphrase, (3) one-sentence summary — with full citation. <em>Due start of Week 11.</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 9. WEEK 11: ARTICLE SUMMARY -->
+      <section>
+        <h2>📘 Week 11 — Writing a Great Article Summary</h2>
+        <div class="callout" style="margin-bottom:.6em;">
+          <strong>Teaching tips:</strong> One page is a <em>hard limit</em>. A summary is not a review — report what the study said, not your opinion. Model it live once under the document camera.
+        </div>
+        <h3>📐 One-Page Summary Template</h3>
+        <pre style="background:#f9fafb; padding:.6em .9em; border-radius:8px; font-size:.82em;"><strong>Title of Article:</strong>
+<strong>Author(s):</strong>
+<strong>Year Published:</strong>
+<strong>Journal / Source:</strong>
+
+1. RESEARCH QUESTION (1–2 sentences)
+   What were they trying to find out?
+
+2. METHOD (2–3 sentences)
+   Who did they study? How did they collect data?
+
+3. KEY FINDINGS (3–4 sentences)
+   What did they discover? Include a number or specific result.
+
+4. IMPLICATIONS / CONCLUSIONS (2–3 sentences)
+   What does it mean? What comes next?
+
+(Optional) ONE QUESTION THIS STUDY RAISED FOR YOU</pre>
+        <p style="font-size:.9em;"><strong>Word count target:</strong> 300–500 words. Single-spaced is fine.</p>
+      </section>
+
+      <!-- 10. WEEK 11 ACTIVITIES + HOMEWORK -->
+      <section>
+        <h2>✏️ Week 11 — Summary Sprint & Full Article Summary</h2>
+        <div class="two-col">
+          <div>
+            <h3>⏱️ Mini Activity — Summary Speed Round</h3>
+            <ol>
+              <li>Choose <strong>one short article</strong> (abstract + intro is enough).</li>
+              <li>Set a timer for <strong>10 minutes</strong>.</li>
+              <li>Every student writes a <strong>4-sentence summary</strong>.</li>
+              <li>Collect and randomly redistribute.</li>
+              <li>Each reader writes <strong>one thing they liked</strong> and <strong>one thing missing</strong>.</li>
+              <li>Return summaries to authors for revision.</li>
+            </ol>
+          </div>
+          <div>
+            <h3>📝 Guided Exercise — Full Article Summary</h3>
+            <p>Read the abstract, intro, methods, results, and discussion — not every word of the full article — then write your one-page summary.</p>
+            <div class="callout">
+              <strong>Before you finish, check:</strong>
+              <ul class="checklist">
+                <li>Did I name the authors and year?</li>
+                <li>Did I explain the method clearly enough?</li>
+                <li>Did I include at least one specific number or finding?</li>
+                <li>Did I give credit with an in-text citation?</li>
+                <li>Did I keep my own opinion out of it?</li>
+              </ul>
+            </div>
+            <div class="callout-yellow" style="margin-top:.5em;">
+              <strong>Month 3 Final Assignment (Due end of Week 12):</strong> One-page summary of a peer-reviewed article related to your topic, plus an in-text citation in your class format (APA / MLA / Chicago).
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 11. MONTH 3 ASSESSMENT -->
+      <section>
+        <h2>📊 Month 3 — Assessment & Grading Guidance</h2>
+        <div class="two-col">
+          <div>
+            <h3>Tools & Timing</h3>
+            <table>
+              <thead><tr><th>Tool</th><th>Purpose</th></tr></thead>
+              <tbody>
+                <tr><td>Abstract autopsy in-class</td><td>Formative — comprehension of article structure</td></tr>
+                <tr><td>Paraphrase ladder homework</td><td>Formative — spot-check paraphrasing skill</td></tr>
+                <tr><td>One-page article summary</td><td>Summative — reading comprehension + academic writing</td></tr>
+              </tbody>
+            </table>
+            <h3 style="margin-top:.5em;">Rubric Snippet (Summary)</h3>
+            <table>
+              <thead><tr><th>Criteria</th><th>Excellent (4)</th><th>Needs Work (1)</th></tr></thead>
+              <tbody>
+                <tr><td>Research question</td><td>Clearly & accurately stated</td><td>Missing</td></tr>
+                <tr><td>Method</td><td>Fully & clearly described</td><td>Missing</td></tr>
+                <tr><td>Key findings</td><td>Specific, includes a number</td><td>Missing</td></tr>
+                <tr><td>Implications</td><td>Thoughtfully included</td><td>Missing</td></tr>
+                <tr><td>Citation</td><td>Complete & correctly formatted</td><td>Missing</td></tr>
+                <tr><td>Originality</td><td>Entirely student’s own words</td><td>Plagiarized</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Common Mistakes to Watch For</h3>
+            <ul>
+              <li>❌ Copying the abstract word-for-word</li>
+              <li>❌ Adding personal opinions (“I think this was amazing!”)</li>
+              <li>❌ Leaving out the method</li>
+              <li>❌ Forgetting the citation</li>
+            </ul>
+            <div class="callout-green" style="margin-top:.5em;">
+              <strong>Optional Extension:</strong> Write a 250-word reflection: “After reading this article, what is one new question I want to explore next?”
+            </div>
+            <div class="callout-yellow" style="margin-top:.5em;">
+              <strong>Grading tip:</strong> This is many students’ first time reading real research. Celebrate the win, acknowledge the struggle, and use peer review to build confidence before grading.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 12. MONTH 3 → 4 TRANSITION -->
+      <section class="center">
+        <h1 style="color:#dc2626;">🔴 Month 4</h1>
+        <h2 style="border:none;">Qualitative Methods</h2>
+        <p>Weeks 13–16 &nbsp;|&nbsp; From reading research to <em>doing</em> it</p>
+        <div class="callout" style="display:inline-block; margin-top:.5em; text-align:left;">
+          <strong>Bridge from Month 3:</strong> “Last month we practiced <em>reading</em> research. Now we’re going to <em>do</em> it — starting with the human side: interviews, observation, and coding.”
+        </div>
+      </section>
+
+      <!-- 13. WEEK 13: INTRO TO QUALITATIVE -->
+      <section>
+        <h2>📘 Week 13 — Introduction to Qualitative Methods</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Definitions</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Qualitative research</strong></td><td>Explores experiences, feelings, and stories through words</td></tr>
+                <tr><td><strong>Quantitative research</strong></td><td>Collects and analyzes numerical data</td></tr>
+                <tr><td><strong>Interview</strong></td><td>Structured conversation to gather information</td></tr>
+                <tr><td><strong>Observation</strong></td><td>Watching and recording behavior without interfering</td></tr>
+                <tr><td><strong>Field notes</strong></td><td>Notes taken during or after observation</td></tr>
+                <tr><td><strong>Coding</strong></td><td>Grouping responses into themes or categories</td></tr>
+                <tr><td><strong>Theme</strong></td><td>A pattern emerging from multiple pieces of data</td></tr>
+                <tr><td><strong>IRB</strong></td><td>Committee that reviews research to protect participants</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>⚖️ Qualitative vs. Quantitative</h3>
+            <table>
+              <thead><tr><th>Feature</th><th>Qualitative</th><th>Quantitative</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Data type</strong></td><td>Words, stories, observations</td><td>Numbers, percentages</td></tr>
+                <tr><td><strong>Sample size</strong></td><td>Small (5–30)</td><td>Large (50–1,000+)</td></tr>
+                <tr><td><strong>Goal</strong></td><td>Understand meaning</td><td>Measure, compare, predict</td></tr>
+                <tr><td><strong>Methods</strong></td><td>Interviews, observations</td><td>Surveys, experiments, tests</td></tr>
+                <tr><td><strong>Output</strong></td><td>Themes, quotes, narratives</td><td>Charts, averages, stats</td></tr>
+                <tr><td><strong>Best for</strong></td><td>“Why?” & “How does it feel?”</td><td>“How many?” & “How much?”</td></tr>
+              </tbody>
+            </table>
+            <div class="callout" style="margin-top:.4em;">
+              <strong>Remember:</strong> Both are research. They often answer different parts of the same question.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 14. WEEK 13 ACTIVITIES + HOMEWORK -->
+      <section>
+        <h2>✏️ Week 13 — Method Match-Up & Homework</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧩 Mini Activity — Method Match-Up</h3>
+            <p>Groups decide: <strong>qualitative, quantitative, or both?</strong></p>
+            <table>
+              <thead><tr><th>Research Question</th><th>Method Type</th></tr></thead>
+              <tbody>
+                <tr><td>How many students walk to school each day?</td><td><span class="badge badge-blue">Quantitative</span></td></tr>
+                <tr><td>What does walking to school feel like?</td><td><span class="badge badge-green">Qualitative</span></td></tr>
+                <tr><td>Why do some students choose the bus over walking?</td><td><span class="badge badge-purple">Both!</span></td></tr>
+                <tr><td>Do students who walk report feeling more alert?</td><td><span class="badge badge-purple">Mixed</span></td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>📝 Guided Exercise — My Qualitative Question</h3>
+            <p><strong>Template:</strong></p>
+            <blockquote>
+              I want to understand __________. The best way to find out is to __________ (interview / observe) __________ (who?) because __________.
+            </blockquote>
+            <p><strong>Example:</strong> “I want to understand how new students feel during their first week… because personal stories reveal details a survey might miss.”</p>
+            <div class="callout-yellow" style="margin-top:.5em;">
+              <strong>Week 13 Homework:</strong> Write your qualitative research question. Then list <strong>3 people</strong> you could realistically interview or observe, with one reason each is a good source. <em>Due start of Week 14.</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 15. WEEK 14: INTERVIEWING -->
+      <section>
+        <h2>📘 Week 14 — Interviewing Skills</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Definitions</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Open-ended question</strong></td><td>Cannot be answered with yes/no; invites sharing</td></tr>
+                <tr><td><strong>Closed question</strong></td><td>Limited set of answers (yes/no)</td></tr>
+                <tr><td><strong>Interview protocol</strong></td><td>Prepared list of planned questions</td></tr>
+                <tr><td><strong>Probe question</strong></td><td>Follow-up that digs deeper</td></tr>
+                <tr><td><strong>Informed consent</strong></td><td>Agreement after explaining purpose & use</td></tr>
+                <tr><td><strong>Recording</strong></td><td>Audio/video capture — always get permission first</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🎙️ Types of Interview Questions</h3>
+            <table>
+              <thead><tr><th>Type</th><th>Purpose</th><th>Example</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Opening</strong></td><td>Build comfort</td><td>“How has your week been?”</td></tr>
+                <tr><td><strong>Core</strong></td><td>Main information</td><td>“Walk me through a typical morning…”</td></tr>
+                <tr><td><strong>Probe</strong></td><td>Go deeper</td><td>“You said it felt rushed — what does that look like?”</td></tr>
+                <tr><td><strong>Example / story</strong></td><td>Vivid memory</td><td>“Tell me about a time you felt proud at school.”</td></tr>
+                <tr><td><strong>Closing</strong></td><td>Wrap up</td><td>“Is there anything I didn’t ask?”</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 16. WEEK 14 ACTIVITIES + HOMEWORK -->
+      <section>
+        <h2>✏️ Week 14 — Question Quality Check & Interview Script</h2>
+        <div class="two-col">
+          <div>
+            <h3>✅ Question Quality Check (15 min)</h3>
+            <p>Write 5 questions. Then check each:</p>
+            <table>
+              <thead><tr><th>Question</th><th>Open-Ended?</th><th>Relevant?</th><th>Clear?</th></tr></thead>
+              <tbody>
+                <tr><td>__________</td><td>✅ / ❌</td><td>✅ / ❌</td><td>✅ / ❌</td></tr>
+                <tr><td>__________</td><td>✅ / ❌</td><td>✅ / ❌</td><td>✅ / ❌</td></tr>
+                <tr><td>__________</td><td>✅ / ❌</td><td>✅ / ❌</td><td>✅ / ❌</td></tr>
+                <tr><td>__________</td><td>✅ / ❌</td><td>✅ / ❌</td><td>✅ / ❌</td></tr>
+                <tr><td>__________</td><td>✅ / ❌</td><td>✅ / ❌</td><td>✅ / ❌</td></tr>
+              </tbody>
+            </table>
+            <p style="font-size:.88em;"><strong>Example conversions:</strong><br>
+            ❌ “Did you like the field trip?” → ✅ “What was the field trip like for you?”<br>
+            ❌ “Do you think homework is fair?” → ✅ “How do you feel about the amount of homework you get?”</p>
+          </div>
+          <div>
+            <h3>📝 Guided Exercise — Build Your Interview Script</h3>
+            <pre style="background:#f9fafb; padding:.6em .9em; border-radius:8px; font-size:.82em;"><strong>INTERVIEW SCRIPT</strong>
+================
+Researcher: __________
+Interviewee: __________
+Date / location: __________
+Consent obtained? [ ] Yes
+
+PART 1: INTRODUCTION (1 min)
+- Thank them · explain purpose · ask about recording
+
+PART 2: WARM-UP (2 min)
+1. How long have you been __________?
+2. What made you interested in __________?
+
+PART 3: CORE QUESTIONS (8–10 min)
+3. [Your main question]
+4. [Your main question]
+5. [Your main question]
+
+PART 4: PROBES (ready to ask naturally)
+- Can you tell me more about that?
+- What was that like for you?
+- How did that make you feel?
+
+PART 5: CLOSING (1 min)
+- “Is there anything I haven’t asked…?”</pre>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Week 14 Homework:</strong> Conduct <strong>one practice interview</strong> on a simple topic (e.g., “favorite childhood hobby”). Record 5 questions and 3 interesting answers. <em>Due start of Week 15.</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 17. WEEK 15: OBSERVATION & FIELD NOTES -->
+      <section>
+        <h2>📘 Week 15 — Observation & Field Notes</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Definitions</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Participant observation</strong></td><td>Joining the activity while observing</td></tr>
+                <tr><td><strong>Non-participant observation</strong></td><td>Watching from outside without joining</td></tr>
+                <tr><td><strong>Field notes</strong></td><td>Notes describing what was seen, heard, and felt</td></tr>
+                <tr><td><strong>Descriptive notes</strong></td><td>Factual, objective descriptions</td></tr>
+                <tr><td><strong>Reflective notes</strong></td><td>Your reactions, guesses, or questions</td></tr>
+                <tr><td><strong>Jotting</strong></td><td>Brief shorthand notes expanded later</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🤔 Good Field Notes vs. Bad Field Notes</h3>
+            <table>
+              <thead><tr><th>❌ Bad</th><th>✅ Better</th></tr></thead>
+              <tbody>
+                <tr><td>“The class was loud.”</td><td>“10:14 AM, five students talked at once; teacher clapped twice.”</td></tr>
+                <tr><td>“Nobody paid attention.”</td><td>“3 raised hands, 7 stared at phones, 8 took notes; 1 passed a note.”</td></tr>
+                <tr><td>“Kids were being silly.”</td><td>“Three boys threw a paper football; one girl laughed; no adult intervened.”</td></tr>
+              </tbody>
+            </table>
+            <div class="callout" style="margin-top:.4em;">
+              <strong>Rule:</strong> Separate what you saw (facts) from what you think about it (interpretations). Label each clearly.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 18. WEEK 15 ACTIVITIES + HOMEWORK -->
+      <section>
+        <h2>✏️ Week 15 — Silent Observation Lab & Observation Plan</h2>
+        <div class="two-col">
+          <div>
+            <h3>👁️ Mini Activity — Silent Observation Lab</h3>
+            <ol>
+              <li>Take students to a visible, contained space (hallway, cafeteria corner, library).</li>
+              <li><strong>10 minutes</strong>: observe silently, no interaction. Jot notes only.</li>
+              <li>Return to the room and expand jottings into <strong>descriptive field notes</strong>.</li>
+            </ol>
+            <p><strong>Include:</strong></p>
+            <ul>
+              <li>Time & place</li>
+              <li>Who was there (don’t name real people unless permitted)</li>
+              <li>Specific actions & words</li>
+              <li>Patterns noticed</li>
+              <li>What surprised you</li>
+            </ul>
+            <div class="callout-yellow" style="margin-top:.4em;">
+              <strong>Safety:</strong> Public, school-approved settings only. No private spaces. No following people.
+            </div>
+          </div>
+          <div>
+            <h3>📝 Guided Exercise — Observation Plan</h3>
+            <pre style="background:#f9fafb; padding:.6em .9em; border-radius:8px; font-size:.82em;"><strong>OBSERVATION PLAN</strong>
+================
+Location: __________
+Date / Time: __________
+Duration: __________
+Focus: __________
+
+WHAT I WILL RECORD:
+- [ ] Number of people present
+- [ ] Specific actions or behaviors
+- [ ] Words or phrases I hear
+- [ ] Timing: when do things happen?
+- [ ] Patterns I notice
+
+BEHAVIORS TO WATCH FOR:
+1. __________
+2. __________
+3. __________</pre>
+            <div class="callout-yellow" style="margin-top:.5em;">
+              <strong>Week 15 Homework:</strong> Complete one observation (10–20 minutes) using your plan. Write descriptive field notes (200–400 words). Include at least one timestamp and one count. Optional: add a “My Reactions” section. <em>Due start of Week 16.</em>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 19. WEEK 16: CODING -->
+      <section>
+        <h2>📘 Week 16 — Coding Qualitative Responses</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧠 Key Definitions</h3>
+            <table>
+              <thead><tr><th>Term</th><th>Definition</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Code</strong></td><td>1–3 word label capturing a main idea</td></tr>
+                <tr><td><strong>Theme</strong></td><td>Broader category grouping similar codes</td></tr>
+                <tr><td><strong>Open coding</strong></td><td>First pass: label each piece independently</td></tr>
+                <tr><td><strong>Axial coding</strong></td><td>Second pass: connect codes &amp; notice relationships</td></tr>
+                <tr><td><strong>Codebook</strong></td><td>Running list of codes &amp; what each means</td></tr>
+                <tr><td><strong>Intercoder reliability</strong></td><td>Two people code the same data &amp; get mostly the same results</td></tr>
+              </tbody>
+            </table>
+            <div class="callout" style="margin-top:.4em;">
+              <strong>Teaching tips:</strong> Coding is labeling, not judging. Start messy — the first round is supposed to be. Use colors to make themes visual.
+            </div>
+          </div>
+          <div>
+            <h3>🧵 The Coding Process: Step by Step</h3>
+            <ol>
+              <li><strong>Read</strong> through your data once — absorb it.</li>
+              <li><strong>Highlight</strong> key phrases.</li>
+              <li><strong>Label</strong> each highlgiht with a 1–3 word code.</li>
+            </ol>
+            <p style="font-size:.88em;"><strong>Example codes:</strong><br>
+            “Salad bar is way nicer.” → <code>food_improved</code><br>
+            “Waited 18 minutes for lunch.” → <code>long_lines</code><br>
+            “I sit with my soccer team.” → <code>social_eating</code><br>
+            “The noise gives me a headache.” → <code>noise_sensitivity</code></p>
+            <h3 style="margin-top:.4em;">4. Group codes into themes. 5. Count &amp; describe.</h3>
+            <table style="font-size:.78em;">
+              <thead><tr><th>Codes</th><th>→ Theme</th></tr></thead>
+              <tbody>
+                <tr><td>food_improved, salad_bar, new_menu_items</td><td>Theme: Food Quality</td></tr>
+                <tr><td>long_lines, short_lunch_time, wait_times</td><td>Theme: Time & Wait</td></tr>
+                <tr><td>social_eating, sit_with_team, friends</td><td>Theme: Social Experience</td></tr>
+                <tr><td>noise_sensitivity, headache, chaos</td><td>Theme: Environment</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+
+      <!-- 20. WEEK 16 ACTIVITIES + HOMEWORK -->
+      <section>
+        <h2>✏️ Week 16 — Theme Sort & Code Your Own Data</h2>
+        <div class="two-col">
+          <div>
+            <h3>🎨 Mini Activity — Theme Sort (20 min)</h3>
+            <p>Hand each group:</p>
+            <ul>
+              <li><strong>15–20 quote strips</strong> on a fictional topic (e.g., student opinions on lunch)</li>
+              <li><strong>4–6 blank index cards</strong> with possible themes</li>
+            </ul>
+            <h3 style="margin-top:.5em;">Task:</h3>
+            <ol>
+              <li>Sort quotes into themes.</li>
+              <li><strong>Invent your own code</strong> for any quote that doesn’t fit.</li>
+              <li>Share: Which quotes were hard? Why? How did you resolve disagreements?</li>
+            </ol>
+            <p style="font-size:.88em;"><strong>Example quotes:</strong><br>
+            “I like having choices in the cafeteria.”<br>
+            “The line is way too long.”<br>
+            “I eat with my friends every day.”<br>
+            “Sometimes I just don’t eat because I don’t have time.”</p>
+          </div>
+          <div>
+            <h3>📝 Guided Exercise — Code Your Own Data</h3>
+            <ol>
+              <li><strong>Read</strong> your interview answers or field notes without marking.</li>
+              <li><strong>Highlight</strong> the 5–10 most meaningful lines.</li>
+              <li><strong>Code</strong> each with a 1–3 word label.</li>
+              <li><strong>Create a codebook:</strong> list each code + its meaning (1 sentence).</li>
+              <li><strong>Group into themes:</strong> name 3–5 total.</li>
+            </ol>
+            <div class="callout" style="margin-top:.4em;">
+              <strong>Deliverable:</strong> Submit coded data + codebook + 3 themes by end of Week 16.
+            </div>
+            <div class="callout-green" style="margin-top:.5em;">
+              <strong>Remember:</strong> You are creating useful categories, not deciding who is “right” or “wrong.” Codes are labels, not judgments.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 21. MONTH 4 FINAL ASSIGNMENT -->
+      <section>
+        <h2>🏆 Month 4 Final Assignment — Interview Script & Results Write-Up</h2>
+        <p><strong>This is your first real qualitative research project.</strong></p>
+        <div class="two-col">
+          <div>
+            <h3>📄 Part A: Interview Script or Observation Plan (1 page)</h3>
+            <p><em>If doing an interview:</em></p>
+            <ul class="checklist">
+              <li>5–8 open-ended interview questions</li>
+              <li>Brief consent statement</li>
+              <li>Notes on who was interviewed and why</li>
+            </ul>
+            <p style="margin-top:.4em;"><em>If doing an observation:</em></p>
+            <ul class="checklist">
+              <li>Location, date, duration</li>
+              <li>3–5 focused observation targets</li>
+              <li>Descriptive field notes (200+ words)</li>
+            </ul>
+          </div>
+          <div>
+            <h3>📄 Part B: Short Results Write-Up (1–2 pages)</h3>
+            <pre style="background:#f9fafb; padding:.6em .9em; border-radius:8px; font-size:.82em;"><strong>RESULTS: [Your Topic]</strong>
+=====================
+RESEARCH QUESTION:
+What did I set out to learn?
+
+METHOD:
+How did I collect data? Who did I interview or observe?
+
+FINDINGS:
+- Theme 1: [Name] — appeared in __ out of __ responses.
+  Example quote: “__”
+- Theme 2: [Name] — appeared in __ out of __ responses.
+  Example quote: “__”
+- Theme 3: [Name] — appeared in __ out of __ responses.
+  Example quote: “__”
+
+(Optional) REFLECTION:
+What surprised me? What would I do differently?</pre>
+          </div>
+        </div>
+      </section>
+
+      <!-- 22. ASSESSMENT & GRADING -->
+      <section>
+        <h2>📊 Assessment & Grading Guidance — Months 3–4</h2>
+        <div class="two-col">
+          <div>
+            <h3>Formative (ongoing, low stakes)</h3>
+            <ul class="checklist">
+              <li>Abstract scan in-class</li>
+              <li>Paraphrase pair-share</li>
+              <li>Question quality check</li>
+              <li>Practice interview with peer feedback</li>
+              <li>Observation field notes</li>
+            </ul>
+            <h3 style="margin-top:.5em;">Summative (end of Months 3–4)</h3>
+            <table>
+              <thead><tr><th>Assignment</th><th>Weight</th></tr></thead>
+              <tbody>
+                <tr><td>One-Page Article Summary (Month 3)</td><td>35%</td></tr>
+                <tr><td>Interview Script / Observation Plan</td><td>25%</td></tr>
+                <tr><td>Short Results Write-Up</td><td>30%</td></tr>
+                <tr><td>Participation & Weekly Exercises</td><td>10%</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>Results Write-Up Rubric Snippet</h3>
+            <table>
+              <thead><tr><th>Criteria</th><th>Excellent (4)</th><th>Needs Work (1)</th></tr></thead>
+              <tbody>
+                <tr><td>Themes grounded in data</td><td>3+ themes tied to specific quotes/notes</td><td>Themes missing</td></tr>
+                <tr><td>Codes explained</td><td>Each theme linked to clear codes</td><td>No codes</td></tr>
+                <tr><td>Quotes / evidence</td><td>2+ direct quotes or observations</td><td>No evidence</td></tr>
+                <tr><td>Reflection / reflexivity</td><td>Honest reflection on process & surprises</td><td>Missing</td></tr>
+              </tbody>
+            </table>
+            <div class="callout" style="margin-top:.5em;">
+              <strong>Key principle:</strong> Build citation habits weekly. Whether grading them perfectly or not, keep the format in play every week.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 23. TEACHING TIPS SUMMARY -->
+      <section>
+        <h2>💡 Teaching Tips — Months 3–4 Summary</h2>
+        <ul class="checklist">
+          <li><strong>Repeat, repeat, repeat.</strong> Students need many abstract scans before it becomes automatic.</li>
+          <li><strong>Use real articles.</strong> Pull from PLOS ONE, Frontiers, or news summaries of real studies.</li>
+          <li><strong>Model vulnerability.</strong> Show a “broken” paraphrase next to a “fixed” one — normalize the struggle.</li>
+          <li><strong>Let students interview people they care about.</strong> They’ll care more and do better work.</li>
+          <li><strong>Respect for participants first.</strong> Discuss consent, anonymity, and researcher responsibility.</li>
+          <li><strong>Celebrate qualitative messiness.</strong> Words can be ambiguous — teach students that wrestling with meaning is <em>part</em> of research.</li>
+          <li><strong>Build citation habits weekly.</strong> Make formatting a muscle-memory exercise.</li>
+        </ul>
+      </section>
+
+      <!-- 24. QUICK-REFERENCE HANDOUT -->
+      <section>
+        <h2>📋 Quick-Reference Handout (for Students)</h2>
+        <div class="two-col">
+          <div>
+            <h3>🧭 The 60-Second Abstract Scan</h3>
+            <ol>
+              <li>Find the <strong>research question</strong> (sentence 1–2)</li>
+              <li>Find the <strong>method</strong> (“we surveyed…”, “participants…”)</li>
+              <li>Find the <strong>key result</strong> (numbers or “significantly”)</li>
+              <li>Note the <strong>implication</strong> (usually the last sentence)</li>
+            </ol>
+            <h3 style="margin-top:.5em;">⚖️ Quote·Paraphrase·Summary at a Glance</h3>
+            <table style="font-size:.78em;">
+              <thead><tr><th>Use a…</th><th>When</th><th>Must cite?</th></tr></thead>
+              <tbody>
+                <tr><td><strong>Direct quote</strong></td><td>Exact words are powerful or technical</td><td>✅ Always</td></tr>
+                <tr><td><strong>Paraphrase</strong></td><td>Need the full idea in your own words</td><td>✅ Always</td></tr>
+                <tr><td><strong>Summary</strong></td><td>Need a quick overview of a whole section</td><td>✅ Always</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div>
+            <h3>🛡️ Three Rules of Qualitative Research</h3>
+            <ol>
+              <li><strong>Consent first.</strong> Always get permission before interviewing or observing.</li>
+              <li><strong>Record faithfully.</strong> Write what you saw and heard — not what you wish you saw.</li>
+              <li><strong>Protect people.</strong> Use pseudonyms in write-ups unless you have explicit permission.</li>
+            </ol>
+            <h3 style="margin-top:.5em;">🧩 Coding Cheat Sheet</h3>
+            <ol>
+              <li><strong>Read</strong> → 2. <strong>Highlight</strong> → 3. <strong>Label</strong> (1–3 words) → 4. <strong>Group into themes</strong> → 5. <strong>Count & describe</strong></li>
+            </ol>
+            <div class="callout-green" style="margin-top:.5em;">
+              <strong>Results Write-Up Minimum:</strong> 3 themes, 2+ pieces of evidence each, and your own explanation of what the pattern means.
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 25. END-OF-MILESTONE REFLECTION + CLOSE -->
+      <section class="center">
+        <h1 style="color:#1a56db;">🔄 End-of-Milestone Reflection</h1>
+        <p style="font-size:1em;">
+          <em>Answer honestly — this is for you, not for a grade:</em>
+        </p>
+        <ol style="font-size:.95em; text-align:left; display:inline-block;">
+          <li>When you first tried to read a journal article, which part felt most intimidating? Does it still?</li>
+          <li>Think about a time you paraphrased successfully. What strategy helped most?</li>
+          <li>What was the hardest part of planning your interview or observation?</li>
+          <li>When you coded your data, what’s one theme or pattern that surprised you?</li>
+          <li>Who is one person who helped you during Months 3–4?</li>
+          <li>What is one research skill you want to practice more before the end of the year?</li>
+        </ol>
+        <h2 style="border:none; color:#374151; margin-top:1em;">You’ve learned to <em>read</em> research.<br>Now you can <em>do</em> it. 🔬</h2>
+        <p style="color:#6b7280; font-size:.8em;">Document created: 2026-06-04 &nbsp;|&nbsp; Course Phase: Months 3–4 of 12</p>
+      </section>
+
+    </div><!-- /.slides -->
+  </div><!-- /.reveal -->
+
+  <!-- Reveal.js JS + plugins -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/reveal.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/notes/notes.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/5.1.0/plugin/highlight/highlight.min.js"></script>
+  <script>
+    Reveal.initialize({
+      hash: true,
+      center: false,
+      transition: 'slide',
+      transitionSpeed: 'default',
+      backgroundTransition: 'fade',
+      controls: true,
+      progress: true,
+      slideNumber: 'c/t',
+      width: 1100,
+      margin: 0.2,
+
+      // Plugins
+      plugins: [ RevealNotes, RevealHighlight ],
+
+      // Speaker notes will be kept minimal/none for student-facing deck
+      notes: { showNotes: false }
+    });
+  </script>
+</body>
+</html>
